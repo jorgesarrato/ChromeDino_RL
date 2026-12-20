@@ -1,5 +1,11 @@
 """
 Python implementation of Chrome's Dino Run game.
+
+Visualization options (toggle with keypresses during play):
+  R - Toggle rays
+  V - Toggle vision bar
+  B - Toggle simple rectangles (instead of sprite assets)
+  H - Toggle this help overlay
 """
 
 import pygame
@@ -8,6 +14,9 @@ import os
 import math
 import numpy as np
 
+# ---------------------------------------------------------------------------
+# Colours
+# ---------------------------------------------------------------------------
 FLOOR_COLOR    = (0, 200, 0)
 OBSTACLE_COLOR = (200, 40, 40)
 BIRD_COLOR     = (40, 40, 200)
@@ -19,20 +28,32 @@ CACTUS_LARGE_COLOR = (0, 100, 0)
 BIRD_RECT_COLOR   = (30, 30, 180)
 TRACK_COLOR       = (160, 160, 160)
 
+# ---------------------------------------------------------------------------
+# Physics / speed
+# ---------------------------------------------------------------------------
 INIT_SPEED = 15
 MAX_SPEED  = 50
 SPEED_INC  = 0.01
 
+# ---------------------------------------------------------------------------
+# Screen
+# ---------------------------------------------------------------------------
 SCREEN_WIDTH  = 1100
 SCREEN_HEIGHT = 600
 
+# ---------------------------------------------------------------------------
+# Raycasting
+# ---------------------------------------------------------------------------
 N_RAYS     = 33
 RAY_LENGTH = 800
-FOV        = 60
+FOV        = 60  # degrees
 
 ray_angles = [i * (FOV / N_RAYS) for i in range(-N_RAYS // 2, N_RAYS // 2)]
 ray_angles = [a * (math.pi / 180) for a in ray_angles]
 
+# ---------------------------------------------------------------------------
+# Asset loading – deferred so pygame.display is not required at import time
+# ---------------------------------------------------------------------------
 ASSETS: dict = {}
 
 def load_assets():
@@ -55,7 +76,11 @@ def load_assets():
     }
 
 
+# ---------------------------------------------------------------------------
+# VisualizationConfig – single place to control all render toggles
+# ---------------------------------------------------------------------------
 class VisualizationConfig:
+    """Holds all render-related toggles; can be mutated at runtime."""
 
     def __init__(self,
                  show_rays:   bool = False,
@@ -68,6 +93,7 @@ class VisualizationConfig:
         self.show_help    = show_help     # overlay keybinding cheatsheet
 
     def handle_keydown(self, event):
+        """Call with a KEYDOWN pygame event to toggle options."""
         if event.key == pygame.K_r:
             self.show_rays = not self.show_rays
         elif event.key == pygame.K_v:
@@ -77,6 +103,10 @@ class VisualizationConfig:
         elif event.key == pygame.K_h:
             self.show_help = not self.show_help
 
+
+# ---------------------------------------------------------------------------
+# DinoGame
+# ---------------------------------------------------------------------------
 class DinoGame:
     def __init__(self, vis_config: VisualizationConfig | None = None):
         self.vis = vis_config or VisualizationConfig()
@@ -101,6 +131,9 @@ class DinoGame:
         self.game_speed = INIT_SPEED
         self._init_objects()
 
+    # ------------------------------------------------------------------
+    # Render
+    # ------------------------------------------------------------------
     def render(self):
         self.SCREEN.fill(SKY_COLOR)
         self.background.draw(self.SCREEN, self.vis.simple_rects)
@@ -124,6 +157,7 @@ class DinoGame:
         score_text = font.render(f'Score: {self.time}', True, (0, 0, 0))
         self.SCREEN.blit(score_text, (10, 10))
 
+        # Speed indicator
         speed_text = font.render(f'Speed: {self.game_speed:.1f}', True, (80, 80, 80))
         self.SCREEN.blit(speed_text, (10, 45))
 
@@ -162,6 +196,9 @@ class DinoGame:
                                  (rect[0] + grid_size, grid_y),
                                  (rect[0] + grid_size, grid_y + grid_size), 1)
 
+    # ------------------------------------------------------------------
+    # Update
+    # ------------------------------------------------------------------
     def update(self, userInput):
         self.background.update(self.game_speed)
         self.dinosaur.update(userInput)
@@ -177,11 +214,14 @@ class DinoGame:
         self.time += 1
         self.game_speed = min(self.game_speed + SPEED_INC, MAX_SPEED)
 
+    # ------------------------------------------------------------------
+    # Vision / raycasting
+    # ------------------------------------------------------------------
     def get_observation(self):
         return self.get_vision(self.SCREEN, draw=False, return_color=True)
 
-    def get_vision(self, SCREEN, draw=True, return_color=False):
-        ray_start_offset = (55, 10)
+    def get_vision(self, SCREEN, draw=True, return_color=False, origin_offset=(0, 0)):
+        ray_start_offset = (55 + origin_offset[0], 10 + origin_offset[1])
         vision = np.zeros((N_RAYS, 3))
         ox = self.dinosaur.dino_rect.x + ray_start_offset[0]
         oy = self.dinosaur.dino_rect.y + ray_start_offset[1]
@@ -196,6 +236,9 @@ class DinoGame:
                 vision[ii, :] = result
         return vision
 
+    # ------------------------------------------------------------------
+    # Game logic
+    # ------------------------------------------------------------------
     def lose(self):
         print(f"Game Over! Your score was: {self.time}")
         pygame.quit()
@@ -209,7 +252,7 @@ class DinoGame:
     def generate_obstacle(self):
         if self.obstacles:               # only one obstacle at a time
             return
-        if random.random() > 0.15:      # 15% chance each frame
+        if random.random() > 0.02:      # 2% chance per frame → avg gap ~50 frames at 30fps
             return
         obstacle_type = random.choice(['small_cactus', 'large_cactus', 'bird'])
         if obstacle_type == 'small_cactus':
@@ -219,6 +262,10 @@ class DinoGame:
         else:
             self.obstacles.append(Bird(self.screen_size[0]))
 
+
+# ---------------------------------------------------------------------------
+# Background
+# ---------------------------------------------------------------------------
 class Background:
     Y_POS = 380
 
@@ -241,15 +288,15 @@ class Background:
         if self.x_pos <= -self.width:
             self.x_pos = 0
 
+
+# ---------------------------------------------------------------------------
+# Dinosaur
+# ---------------------------------------------------------------------------
 class Dinosaur:
     X_POS        = 80
     Y_POS        = 310
     Y_POS_DUCK   = 340
     FRAMES_PER_IMAGE = 5
-
-    RECT_SIZE_RUN  = (44, 47)
-    RECT_SIZE_DUCK = (59, 30)
-    RECT_SIZE_JUMP = (44, 47)
 
     def __init__(self, gravity, jump_velocity):
         self.gravity       = gravity
@@ -266,6 +313,7 @@ class Dinosaur:
         self.dino_rect.y = self.Y_POS
         self.image = self.running_imgs[0]
 
+    # ------------------------------------------------------------------
     def update(self, userInput):
         if self.state == 'jumping':
             self._apply_gravity()
@@ -314,11 +362,18 @@ class Dinosaur:
 
     def draw(self, SCREEN, simple_rects=False):
         if simple_rects:
+            # dino_rect is always updated from the current image's get_rect(),
+            # so its size exactly matches the sprite — no hardcoding needed.
             pygame.draw.rect(SCREEN, DINO_COLOR, self.dino_rect)
         else:
             SCREEN.blit(self.image, (self.dino_rect.x, self.dino_rect.y))
 
+
+# ---------------------------------------------------------------------------
+# Obstacles
+# ---------------------------------------------------------------------------
 class Obstacle:
+    # Subclasses set these
     RECT_COLOR = OBSTACLE_COLOR
 
     def __init__(self, images, type_index, screen_width):
@@ -371,6 +426,10 @@ class Bird(Obstacle):
             SCREEN.blit(self.images[self.index // self.FRAMES_PER_IMAGE], self.rect)
             self.index += 1
 
+
+# ---------------------------------------------------------------------------
+# RayCast
+# ---------------------------------------------------------------------------
 class RayCast:
     def __init__(self, x, y, angle, length):
         self.x      = x
@@ -465,6 +524,10 @@ class RayCast:
             return np.array(self._attenuate(color, dist), dtype=float)
         return None
 
+
+# ---------------------------------------------------------------------------
+# Main loop
+# ---------------------------------------------------------------------------
 def play_game():
     pygame.init()
 

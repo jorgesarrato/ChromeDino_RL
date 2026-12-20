@@ -1,0 +1,1468 @@
+pygame 2.6.1 (SDL 2.28.4, Python 3.10.12)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+[Ep    1]  start= 48.4→end= 48.8 (bucket 48-49)  steps=   41  ε=0.995  avg100=41.0
+[Ep    2]  start= 39.1→end= 39.5 (bucket 39-40)  steps=   39  ε=0.990  avg100=40.0
+[Ep    3]  start= 17.6→end= 18.9 (bucket 17-18)  steps=  139  ε=0.985  avg100=73.0
+[Ep    4]  start= 18.4→end= 19.1 (bucket 18-19)  steps=   66  ε=0.980  avg100=71.2
+[Ep    5]  start= 19.5→end= 20.8 (bucket 19-20)  steps=  127  ε=0.975  avg100=82.4
+[Ep    6]  start= 34.9→end= 36.4 (bucket 34-35)  steps=  149  ε=0.970  avg100=93.5
+[Ep    7]  start= 43.2→end= 44.5 (bucket 43-44)  steps=  130  ε=0.966  avg100=98.7
+[Ep    8]  start= 41.0→end= 41.3 (bucket 40-41)  steps=   29  ε=0.961  avg100=90.0
+[Ep    9]  start= 41.1→end= 42.3 (bucket 41-42)  steps=  115  ε=0.956  avg100=92.8
+[Ep   10]  start= 35.2→end= 35.9 (bucket 35-36)  steps=   71  ε=0.951  avg100=90.6
+[Ep   11]  start= 35.1→end= 35.8 (bucket 35-36)  steps=   66  ε=0.946  avg100=88.4
+[Ep   12]  start= 27.0→end= 29.0 (bucket 26-27)  steps=  202  ε=0.942  avg100=97.8
+[Ep   13]  start= 44.2→end= 44.6 (bucket 44-45)  steps=   36  ε=0.937  avg100=93.1
+[Ep   14]  start= 40.4→end= 41.6 (bucket 40-41)  steps=  122  ε=0.932  avg100=95.1
+[Ep   15]  start= 40.1→end= 41.9 (bucket 40-41)  steps=  187  ε=0.928  avg100=101.3
+[Ep   16]  start= 44.1→end= 48.7 (bucket 44-45)  steps=  459  ε=0.923  avg100=123.6
+[Ep   17]  start= 21.1→end= 21.8 (bucket 21-22)  steps=   65  ε=0.918  avg100=120.2
+[Ep   18]  start= 32.1→end= 32.6 (bucket 32-33)  steps=   50  ε=0.914  avg100=116.3
+[Ep   19]  start= 45.2→end= 46.1 (bucket 45-46)  steps=   95  ε=0.909  avg100=115.2
+[Ep   20]  start= 41.5→end= 41.8 (bucket 41-42)  steps=   27  ε=0.905  avg100=110.8
+[Ep   21]  start= 29.2→end= 29.6 (bucket 29-30)  steps=   40  ε=0.900  avg100=107.4
+[Ep   22]  start= 38.1→end= 40.0 (bucket 38-39)  steps=  183  ε=0.896  avg100=110.8
+[Ep   23]  start= 42.2→end= 44.5 (bucket 42-43)  steps=  236  ε=0.891  avg100=116.3
+[Ep   24]  start= 36.0→end= 37.0 (bucket 36-37)  steps=   99  ε=0.887  avg100=115.5
+[Ep   25]  start= 36.9→end= 39.0 (bucket 36-37)  steps=  218  ε=0.882  avg100=119.6
+[Ep   26]  start= 15.0→end= 16.1 (bucket 15-16)  steps=  107  ε=0.878  avg100=119.2
+[Ep   27]  start= 38.1→end= 40.1 (bucket 38-39)  steps=  199  ε=0.873  avg100=122.1
+[Ep   28]  start= 25.8→end= 27.3 (bucket 25-26)  steps=  150  ε=0.869  avg100=123.1
+[Ep   29]  start= 16.8→end= 17.7 (bucket 16-17)  steps=   86  ε=0.865  avg100=121.8
+[Ep   30]  start= 47.3→end= 49.4 (bucket 47-48)  steps=  212  ε=0.860  avg100=124.8
+[Ep   31]  start= 24.3→end= 25.9 (bucket 24-25)  steps=  158  ε=0.856  avg100=125.9
+[Ep   32]  start= 27.9→end= 28.8 (bucket 27-28)  steps=   89  ε=0.852  avg100=124.8
+[Ep   33]  start= 33.9→end= 35.8 (bucket 33-34)  steps=  183  ε=0.848  avg100=126.5
+[Ep   34]  start= 15.4→end= 18.0 (bucket 15-16)  steps=  260  ε=0.843  avg100=130.4
+[Ep   35]  start= 44.0→end= 45.8 (bucket 44-45)  steps=  178  ε=0.839  avg100=131.8
+[Ep   36]  start= 21.8→end= 23.0 (bucket 21-22)  steps=  112  ε=0.835  avg100=131.2
+[Ep   37]  start= 19.3→end= 21.6 (bucket 19-20)  steps=  225  ε=0.831  avg100=133.8
+[Ep   38]  start= 34.8→end= 35.8 (bucket 34-35)  steps=   99  ε=0.827  avg100=132.9
+[Ep   39]  start= 41.1→end= 42.6 (bucket 41-42)  steps=  146  ε=0.822  avg100=133.2
+[Ep   40]  start= 46.6→end= 46.8 (bucket 46-47)  steps=   27  ε=0.818  avg100=130.6
+[Ep   41]  start= 48.5→end= 50.0 (bucket 48-49)  steps=  172  ε=0.814  avg100=131.6
+[Ep   42]  start= 18.4→end= 19.0 (bucket 18-19)  steps=   58  ε=0.810  avg100=129.8
+[Ep   43]  start= 30.2→end= 32.6 (bucket 30-31)  steps=  240  ε=0.806  avg100=132.4
+[Ep   44]  start= 40.5→end= 40.9 (bucket 40-41)  steps=   31  ε=0.802  avg100=130.1
+[Ep   45]  start= 21.8→end= 22.6 (bucket 21-22)  steps=   81  ε=0.798  avg100=129.0
+[Ep   46]  start= 19.0→end= 19.7 (bucket 18-19)  steps=   77  ε=0.794  avg100=127.8
+[Ep   47]  start= 28.9→end= 31.0 (bucket 28-29)  steps=  207  ε=0.790  avg100=129.5
+[Ep   48]  start= 38.2→end= 40.2 (bucket 38-39)  steps=  193  ε=0.786  avg100=130.9
+[Ep   49]  start= 28.0→end= 29.8 (bucket 27-28)  steps=  184  ε=0.782  avg100=131.9
+[Ep   50]  start= 20.4→end= 23.5 (bucket 20-21)  steps=  303  ε=0.778  avg100=135.4
+[Ep   51]  start= 31.9→end= 33.1 (bucket 31-32)  steps=  121  ε=0.774  avg100=135.1
+[Ep   52]  start= 48.4→end= 49.7 (bucket 48-49)  steps=  129  ε=0.771  avg100=135.0
+[Ep   53]  start= 39.5→end= 41.1 (bucket 39-40)  steps=  160  ε=0.767  avg100=135.4
+[Ep   54]  start= 25.9→end= 26.3 (bucket 25-26)  steps=   38  ε=0.763  avg100=133.6
+[Ep   55]  start= 29.2→end= 29.9 (bucket 29-30)  steps=   72  ε=0.759  avg100=132.5
+[Ep   56]  start= 29.2→end= 31.1 (bucket 29-30)  steps=  193  ε=0.755  avg100=133.6
+[Ep   57]  start= 27.2→end= 28.6 (bucket 27-28)  steps=  146  ε=0.751  avg100=133.8
+[Ep   58]  start= 20.8→end= 22.6 (bucket 20-21)  steps=  176  ε=0.748  avg100=134.5
+[Ep   59]  start= 39.0→end= 41.3 (bucket 39-40)  steps=  224  ε=0.744  avg100=136.1
+[Ep   60]  start= 43.7→end= 45.9 (bucket 43-44)  steps=  218  ε=0.740  avg100=137.4
+[Ep   61]  start= 29.2→end= 29.7 (bucket 29-30)  steps=   56  ε=0.737  avg100=136.1
+[Ep   62]  start= 27.8→end= 28.2 (bucket 27-28)  steps=   36  ε=0.733  avg100=134.5
+[Ep   63]  start= 35.4→end= 36.2 (bucket 35-36)  steps=   84  ε=0.729  avg100=133.7
+[Ep   64]  start= 21.2→end= 21.6 (bucket 21-22)  steps=   48  ε=0.726  avg100=132.3
+[Ep   65]  start= 45.3→end= 45.7 (bucket 45-46)  steps=   34  ε=0.722  avg100=130.8
+[Ep   66]  start= 36.9→end= 37.6 (bucket 36-37)  steps=   72  ε=0.718  avg100=129.9
+[Ep   67]  start= 24.5→end= 25.4 (bucket 24-25)  steps=   95  ε=0.715  avg100=129.4
+[Ep   68]  start= 32.5→end= 34.9 (bucket 32-33)  steps=  240  ε=0.711  avg100=131.0
+[Ep   69]  start= 41.4→end= 42.6 (bucket 41-42)  steps=  124  ε=0.708  avg100=130.9
+[Ep   70]  start= 25.6→end= 27.3 (bucket 25-26)  steps=  168  ε=0.704  avg100=131.5
+[Ep   71]  start= 38.3→end= 38.7 (bucket 38-39)  steps=   40  ε=0.701  avg100=130.2
+[Ep   72]  start= 43.0→end= 43.3 (bucket 42-43)  steps=   32  ε=0.697  avg100=128.8
+[Ep   73]  start= 25.5→end= 26.1 (bucket 25-26)  steps=   52  ε=0.694  avg100=127.8
+[Ep   74]  start= 46.7→end= 48.4 (bucket 46-47)  steps=  177  ε=0.690  avg100=128.4
+[Ep   75]  start= 26.9→end= 27.6 (bucket 26-27)  steps=   62  ε=0.687  avg100=127.5
+[Ep   76]  start= 16.7→end= 17.4 (bucket 16-17)  steps=   70  ε=0.683  avg100=126.8
+[Ep   77]  start= 47.1→end= 50.0 (bucket 47-48)  steps=  298  ε=0.680  avg100=129.0
+[Ep   78]  start= 22.7→end= 23.3 (bucket 22-23)  steps=   58  ε=0.676  avg100=128.1
+[Ep   79]  start= 49.9→end= 50.0 (bucket 49-50)  steps=   42  ε=0.673  avg100=127.0
+[Ep   80]  start= 25.4→end= 26.2 (bucket 25-26)  steps=   78  ε=0.670  avg100=126.4
+[Ep   81]  start= 46.2→end= 46.9 (bucket 46-47)  steps=   74  ε=0.666  avg100=125.7
+[Ep   82]  start= 22.5→end= 23.3 (bucket 22-23)  steps=   79  ε=0.663  avg100=125.2
+[Ep   83]  start= 32.7→end= 33.2 (bucket 32-33)  steps=   56  ε=0.660  avg100=124.3
+[Ep   84]  start= 49.2→end= 49.9 (bucket 49-50)  steps=   76  ε=0.656  avg100=123.8
+[Ep   85]  start= 21.1→end= 25.2 (bucket 21-22)  steps=  413  ε=0.653  avg100=127.2
+[Ep   86]  start= 43.9→end= 47.0 (bucket 43-44)  steps=  312  ε=0.650  avg100=129.3
+[Ep   87]  start= 50.0→end= 50.0 (bucket 49-50)  steps=  381  ε=0.647  avg100=132.2
+[Ep   88]  start= 31.8→end= 35.3 (bucket 31-32)  steps=  344  ε=0.643  avg100=134.6
+[Ep   89]  start= 40.4→end= 41.5 (bucket 40-41)  steps=  114  ε=0.640  avg100=134.4
+[Ep   90]  start= 28.0→end= 30.5 (bucket 28-29)  steps=  244  ε=0.637  avg100=135.6
+[Ep   91]  start= 38.3→end= 38.7 (bucket 38-39)  steps=   41  ε=0.634  avg100=134.6
+[Ep   92]  start= 45.2→end= 45.8 (bucket 45-46)  steps=   61  ε=0.631  avg100=133.8
+[Ep   93]  start= 45.5→end= 45.9 (bucket 45-46)  steps=   36  ε=0.627  avg100=132.7
+[Ep   94]  start= 32.4→end= 36.6 (bucket 32-33)  steps=  418  ε=0.624  avg100=135.7
+[Ep   95]  start= 23.4→end= 24.8 (bucket 23-24)  steps=  140  ε=0.621  avg100=135.8
+[Ep   96]  start= 32.2→end= 32.8 (bucket 32-33)  steps=   61  ε=0.618  avg100=135.0
+[Ep   97]  start= 22.8→end= 23.4 (bucket 22-23)  steps=   56  ε=0.615  avg100=134.2
+[Ep   98]  start= 26.4→end= 27.3 (bucket 26-27)  steps=   81  ε=0.612  avg100=133.7
+[Ep   99]  start= 39.4→end= 43.0 (bucket 39-40)  steps=  362  ε=0.609  avg100=136.0
+[Ep  100]  start= 16.6→end= 17.1 (bucket 16-17)  steps=   56  ε=0.606  avg100=135.2
+[Eval ep 100] median=85 mean=102 min=66 max=196  (best median 0)
+[Agent] Saved to checkpoints/exp_gamma95/best_vision.pth
+[Ep  101]  start= 18.0→end= 21.2 (bucket 18-19)  steps=  315  ε=0.603  avg100=137.9
+[Ep  102]  start= 41.7→end= 45.3 (bucket 41-42)  steps=  354  ε=0.600  avg100=141.1
+[Ep  103]  start= 35.2→end= 37.5 (bucket 35-36)  steps=  232  ε=0.597  avg100=142.0
+[Ep  104]  start= 33.3→end= 34.9 (bucket 33-34)  steps=  164  ε=0.594  avg100=143.0
+[Ep  105]  start= 18.1→end= 19.0 (bucket 18-19)  steps=   85  ε=0.591  avg100=142.5
+[Ep  106]  start= 15.3→end= 16.1 (bucket 15-16)  steps=   76  ε=0.588  avg100=141.8
+[Ep  107]  start= 25.9→end= 27.0 (bucket 25-26)  steps=  110  ε=0.585  avg100=141.6
+[Ep  108]  start= 23.7→end= 29.3 (bucket 23-24)  steps=  561  ε=0.582  avg100=146.9
+[Ep  109]  start= 46.9→end= 47.2 (bucket 46-47)  steps=   38  ε=0.579  avg100=146.2
+[Ep  110]  start= 29.8→end= 31.6 (bucket 29-30)  steps=  189  ε=0.576  avg100=147.3
+[Ep  111]  start= 40.7→end= 41.0 (bucket 40-41)  steps=   29  ε=0.573  avg100=147.0
+[Ep  112]  start= 48.6→end= 50.0 (bucket 48-49)  steps=  306  ε=0.570  avg100=148.0
+[Ep  113]  start= 35.0→end= 36.4 (bucket 34-35)  steps=  148  ε=0.568  avg100=149.1
+[Ep  114]  start= 27.7→end= 28.0 (bucket 27-28)  steps=   35  ε=0.565  avg100=148.3
+[Ep  115]  start= 49.4→end= 50.0 (bucket 49-50)  steps=  149  ε=0.562  avg100=147.9
+[Ep  116]  start= 21.6→end= 22.5 (bucket 21-22)  steps=   92  ε=0.559  avg100=144.2
+[Ep  117]  start= 28.1→end= 29.3 (bucket 28-29)  steps=  112  ε=0.556  avg100=144.7
+[Ep  118]  start= 15.9→end= 17.4 (bucket 15-16)  steps=  148  ε=0.554  avg100=145.7
+[Ep  119]  start= 16.1→end= 17.1 (bucket 16-17)  steps=   98  ε=0.551  avg100=145.7
+[Ep  120]  start= 46.3→end= 46.6 (bucket 46-47)  steps=   32  ε=0.548  avg100=145.7
+[Ep  121]  start= 41.4→end= 42.9 (bucket 41-42)  steps=  150  ε=0.545  avg100=146.8
+[Ep  122]  start= 29.0→end= 34.7 (bucket 29-30)  steps=  562  ε=0.543  avg100=150.6
+[Ep  123]  start= 30.5→end= 31.2 (bucket 30-31)  steps=   62  ε=0.540  avg100=148.9
+[Ep  124]  start= 26.1→end= 28.0 (bucket 26-27)  steps=  197  ε=0.537  avg100=149.9
+[Ep  125]  start= 27.7→end= 28.6 (bucket 27-28)  steps=   86  ε=0.534  avg100=148.6
+[Ep  126]  start= 45.1→end= 45.7 (bucket 45-46)  steps=   62  ε=0.532  avg100=148.1
+[Ep  127]  start= 32.5→end= 33.8 (bucket 32-33)  steps=  126  ε=0.529  avg100=147.4
+[Ep  128]  start= 34.5→end= 35.1 (bucket 34-35)  steps=   62  ε=0.526  avg100=146.5
+[Ep  129]  start= 21.8→end= 22.5 (bucket 21-22)  steps=   79  ε=0.524  avg100=146.4
+[Ep  130]  start= 15.6→end= 19.6 (bucket 15-16)  steps=  400  ε=0.521  avg100=148.3
+[Ep  131]  start= 18.8→end= 19.5 (bucket 18-19)  steps=   66  ε=0.519  avg100=147.4
+[Ep  132]  start= 27.9→end= 35.0 (bucket 27-28)  steps=  713  ε=0.516  avg100=153.6
+[Ep  133]  start= 19.7→end= 21.4 (bucket 19-20)  steps=  170  ε=0.513  avg100=153.5
+[Ep  134]  start= 16.6→end= 17.2 (bucket 16-17)  steps=   62  ε=0.511  avg100=151.5
+[Ep  135]  start= 18.4→end= 19.0 (bucket 18-19)  steps=   55  ε=0.508  avg100=150.3
+[Ep  136]  start= 22.7→end= 23.4 (bucket 22-23)  steps=   65  ε=0.506  avg100=149.8
+[Ep  137]  start= 45.1→end= 45.5 (bucket 45-46)  steps=   39  ε=0.503  avg100=147.9
+[Ep  138]  start= 42.7→end= 43.8 (bucket 42-43)  steps=  113  ε=0.501  avg100=148.1
+[Ep  139]  start= 45.6→end= 47.1 (bucket 45-46)  steps=  155  ε=0.498  avg100=148.2
+[Ep  140]  start= 41.1→end= 41.9 (bucket 41-42)  steps=   82  ε=0.496  avg100=148.7
+[Ep  141]  start= 25.9→end= 27.4 (bucket 25-26)  steps=  147  ε=0.493  avg100=148.5
+[Ep  142]  start= 18.6→end= 21.4 (bucket 18-19)  steps=  285  ε=0.491  avg100=150.8
+[Ep  143]  start= 20.6→end= 21.5 (bucket 20-21)  steps=   90  ε=0.488  avg100=149.2
+[Ep  144]  start= 38.0→end= 39.5 (bucket 37-38)  steps=  156  ε=0.486  avg100=150.5
+[Ep  145]  start= 17.9→end= 18.5 (bucket 17-18)  steps=   66  ε=0.483  avg100=150.3
+[Ep  146]  start= 17.5→end= 18.2 (bucket 17-18)  steps=   67  ε=0.481  avg100=150.2
+[Ep  147]  start= 16.0→end= 17.8 (bucket 15-16)  steps=  181  ε=0.479  avg100=150.0
+[Ep  148]  start= 38.8→end= 40.6 (bucket 38-39)  steps=  176  ε=0.476  avg100=149.8
+[Ep  149]  start= 45.8→end= 46.0 (bucket 45-46)  steps=   23  ε=0.474  avg100=148.2
+[Ep  150]  start= 43.5→end= 45.6 (bucket 43-44)  steps=  203  ε=0.471  avg100=147.2
+[Ep  151]  start= 36.0→end= 38.3 (bucket 36-37)  steps=  225  ε=0.469  avg100=148.2
+[Ep  152]  start= 34.5→end= 35.1 (bucket 34-35)  steps=   57  ε=0.467  avg100=147.5
+[Ep  153]  start= 37.1→end= 38.8 (bucket 37-38)  steps=  167  ε=0.464  avg100=147.6
+[Ep  154]  start= 23.0→end= 24.0 (bucket 23-24)  steps=  103  ε=0.462  avg100=148.2
+[Ep  155]  start= 42.9→end= 46.0 (bucket 42-43)  steps=  307  ε=0.460  avg100=150.6
+[Ep  156]  start= 35.1→end= 36.9 (bucket 35-36)  steps=  177  ε=0.458  avg100=150.4
+[Ep  157]  start= 25.0→end= 25.6 (bucket 24-25)  steps=   59  ε=0.455  avg100=149.6
+[Ep  158]  start= 44.3→end= 47.8 (bucket 44-45)  steps=  341  ε=0.453  avg100=151.2
+[Ep  159]  start= 35.3→end= 35.9 (bucket 35-36)  steps=   62  ε=0.451  avg100=149.6
+[Ep  160]  start= 16.4→end= 17.7 (bucket 16-17)  steps=  130  ε=0.448  avg100=148.7
+[Ep  161]  start= 28.4→end= 28.8 (bucket 28-29)  steps=   37  ε=0.446  avg100=148.5
+[Ep  162]  start= 46.0→end= 46.3 (bucket 46-47)  steps=   30  ε=0.444  avg100=148.5
+[Ep  163]  start= 16.1→end= 19.5 (bucket 16-17)  steps=  341  ε=0.442  avg100=151.0
+[Ep  164]  start= 35.3→end= 36.8 (bucket 35-36)  steps=  158  ε=0.440  avg100=152.1
+[Ep  165]  start= 29.4→end= 29.7 (bucket 29-30)  steps=   37  ε=0.437  avg100=152.2
+[Ep  166]  start= 26.2→end= 26.6 (bucket 26-27)  steps=   41  ε=0.435  avg100=151.9
+[Ep  167]  start= 28.5→end= 29.1 (bucket 28-29)  steps=   62  ε=0.433  avg100=151.5
+[Ep  168]  start= 34.6→end= 35.3 (bucket 34-35)  steps=   74  ε=0.431  avg100=149.9
+[Ep  169]  start= 34.6→end= 38.8 (bucket 34-35)  steps=  411  ε=0.429  avg100=152.7
+[Ep  170]  start= 33.7→end= 34.1 (bucket 33-34)  steps=   38  ε=0.427  avg100=151.4
+[Ep  171]  start= 45.8→end= 47.4 (bucket 45-46)  steps=  158  ε=0.424  avg100=152.6
+[Ep  172]  start= 40.9→end= 42.0 (bucket 40-41)  steps=  111  ε=0.422  avg100=153.4
+[Ep  173]  start= 23.3→end= 24.7 (bucket 23-24)  steps=  137  ε=0.420  avg100=154.3
+[Ep  174]  start= 46.4→end= 48.7 (bucket 46-47)  steps=  236  ε=0.418  avg100=154.8
+[Ep  175]  start= 15.9→end= 16.8 (bucket 15-16)  steps=   94  ε=0.416  avg100=155.2
+[Ep  176]  start= 25.6→end= 26.1 (bucket 25-26)  steps=   56  ε=0.414  avg100=155.0
+[Ep  177]  start= 28.5→end= 31.8 (bucket 28-29)  steps=  333  ε=0.412  avg100=155.4
+[Ep  178]  start= 50.0→end= 50.0 (bucket 49-50)  steps=   57  ε=0.410  avg100=155.4
+[Ep  179]  start= 33.6→end= 36.4 (bucket 33-34)  steps=  281  ε=0.408  avg100=157.8
+[Ep  180]  start= 42.0→end= 42.5 (bucket 41-42)  steps=   58  ε=0.406  avg100=157.6
+[Ep  181]  start= 18.2→end= 19.0 (bucket 18-19)  steps=   78  ε=0.404  avg100=157.6
+[Ep  182]  start= 30.8→end= 32.2 (bucket 30-31)  steps=  145  ε=0.402  avg100=158.3
+[Ep  183]  start= 24.6→end= 25.0 (bucket 24-25)  steps=   40  ε=0.400  avg100=158.1
+[Ep  184]  start= 48.0→end= 48.5 (bucket 47-48)  steps=   53  ε=0.398  avg100=157.9
+[Ep  185]  start= 26.6→end= 29.5 (bucket 26-27)  steps=  285  ε=0.396  avg100=156.6
+[Ep  186]  start= 48.8→end= 49.2 (bucket 48-49)  steps=   41  ε=0.394  avg100=153.9
+[Ep  187]  start= 49.1→end= 49.4 (bucket 49-50)  steps=   34  ε=0.392  avg100=150.4
+[Ep  188]  start= 25.4→end= 26.5 (bucket 25-26)  steps=  110  ε=0.390  avg100=148.1
+[Ep  189]  start= 24.1→end= 25.6 (bucket 24-25)  steps=  156  ε=0.388  avg100=148.5
+[Ep  190]  start= 47.3→end= 47.5 (bucket 47-48)  steps=   25  ε=0.386  avg100=146.3
+[Ep  191]  start= 21.5→end= 24.8 (bucket 21-22)  steps=  336  ε=0.384  avg100=149.2
+[Ep  192]  start= 31.1→end= 31.5 (bucket 31-32)  steps=   32  ε=0.382  avg100=149.0
+[Ep  193]  start= 38.0→end= 38.8 (bucket 38-39)  steps=   75  ε=0.380  avg100=149.3
+[Ep  194]  start= 20.4→end= 21.3 (bucket 20-21)  steps=   88  ε=0.378  avg100=146.1
+[Ep  195]  start= 37.0→end= 38.4 (bucket 37-38)  steps=  135  ε=0.376  avg100=146.0
+[Ep  196]  start= 15.7→end= 18.9 (bucket 15-16)  steps=  313  ε=0.374  avg100=148.5
+[Ep  197]  start= 26.5→end= 26.9 (bucket 26-27)  steps=   39  ε=0.373  avg100=148.3
+[Ep  198]  start= 29.0→end= 32.3 (bucket 28-29)  steps=  338  ε=0.371  avg100=150.9
+[Ep  199]  start= 34.3→end= 39.6 (bucket 34-35)  steps=  529  ε=0.369  avg100=152.6
+[Ep  200]  start= 38.9→end= 41.0 (bucket 38-39)  steps=  202  ε=0.367  avg100=154.1
+[Agent] Saved to checkpoints/exp_gamma95/dino_vision_ep200.pth
+
+── Curriculum scores ──
+  [15-16]: avg=185.4
+  [16-17]: avg=131.1
+  [17-18]: avg=67.4
+  [18-19]: avg=118.0
+  [19-20]: avg=111.9
+  [20-21]: avg=106.0
+  [21-22]: avg=160.1
+  [22-23]: avg=58.5
+  [23-24]: avg=150.5
+  [24-25]: avg=84.2
+  [25-26]: avg=93.0
+  [26-27]: avg=110.6
+  [27-28]: avg=203.7
+  [28-29]: avg=179.1
+  [29-30]: avg=160.4
+  [30-31]: avg=95.2
+  [31-32]: avg=102.5
+  [32-33]: avg=130.2
+  [33-34]: avg=122.5
+  [34-35]: avg=221.5
+  [35-36]: avg=113.3
+  [36-37]: avg=115.0
+  [37-38]: avg=99.3
+  [38-39]: avg=121.5
+  [39-40]: avg=153.2
+  [40-41]: avg=79.9
+  [41-42]: avg=114.5
+  [42-43]: avg=128.2
+  [43-44]: avg=152.2
+  [44-45]: avg=179.6
+  [45-46]: avg=81.1
+  [46-47]: avg=89.6
+  [47-48]: avg=93.8
+  [48-49]: avg=111.0
+  [49-50]: avg=96.1
+[Eval ep 200] median=471 mean=900 min=76 max=3200  (best median 85)
+[Agent] Saved to checkpoints/exp_gamma95/best_vision.pth
+[Ep  201]  start= 15.6→end= 16.4 (bucket 15-16)  steps=   86  ε=0.365  avg100=151.8
+[Ep  202]  start= 48.3→end= 48.8 (bucket 48-49)  steps=   49  ε=0.363  avg100=148.7
+[Ep  203]  start= 40.3→end= 41.9 (bucket 40-41)  steps=  153  ε=0.361  avg100=147.9
+[Ep  204]  start= 40.7→end= 41.1 (bucket 40-41)  steps=   42  ε=0.360  avg100=146.7
+[Ep  205]  start= 16.3→end= 17.7 (bucket 16-17)  steps=  134  ε=0.358  avg100=147.2
+[Ep  206]  start= 22.4→end= 23.0 (bucket 22-23)  steps=   61  ε=0.356  avg100=147.0
+[Ep  207]  start= 26.7→end= 28.0 (bucket 26-27)  steps=  134  ε=0.354  avg100=147.3
+[Ep  208]  start= 47.3→end= 48.5 (bucket 47-48)  steps=  118  ε=0.353  avg100=142.8
+[Ep  209]  start= 29.8→end= 30.9 (bucket 29-30)  steps=  118  ε=0.351  avg100=143.7
+[Ep  210]  start= 34.6→end= 35.9 (bucket 34-35)  steps=  131  ε=0.349  avg100=143.1
+[Ep  211]  start= 18.9→end= 19.9 (bucket 18-19)  steps=  101  ε=0.347  avg100=143.8
+[Ep  212]  start= 17.6→end= 18.6 (bucket 17-18)  steps=   96  ε=0.346  avg100=141.7
+[Ep  213]  start= 22.7→end= 26.2 (bucket 22-23)  steps=  357  ε=0.344  avg100=143.8
+[Ep  214]  start= 32.8→end= 35.3 (bucket 32-33)  steps=  254  ε=0.342  avg100=146.0
+[Ep  215]  start= 23.3→end= 25.1 (bucket 23-24)  steps=  180  ε=0.340  avg100=146.3
+[Ep  216]  start= 42.5→end= 44.3 (bucket 42-43)  steps=  177  ε=0.339  avg100=147.1
+[Ep  217]  start= 48.7→end= 49.2 (bucket 48-49)  steps=   54  ε=0.337  avg100=146.6
+[Ep  218]  start= 47.1→end= 50.0 (bucket 47-48)  steps=  420  ε=0.335  avg100=149.3
+[Ep  219]  start= 18.2→end= 19.1 (bucket 18-19)  steps=   88  ε=0.334  avg100=149.2
+[Ep  220]  start= 19.9→end= 22.0 (bucket 19-20)  steps=  214  ε=0.332  avg100=151.0
+[Ep  221]  start= 40.2→end= 41.5 (bucket 40-41)  steps=  122  ε=0.330  avg100=150.7
+[Ep  222]  start= 31.2→end= 33.8 (bucket 31-32)  steps=  264  ε=0.329  avg100=147.7
+[Ep  223]  start= 33.4→end= 38.5 (bucket 33-34)  steps=  504  ε=0.327  avg100=152.2
+[Ep  224]  start= 20.9→end= 23.2 (bucket 20-21)  steps=  228  ε=0.325  avg100=152.5
+[Ep  225]  start= 41.3→end= 45.8 (bucket 41-42)  steps=  451  ε=0.324  avg100=156.1
+[Ep  226]  start= 17.9→end= 20.0 (bucket 17-18)  steps=  213  ε=0.322  avg100=157.6
+[Ep  227]  start= 38.0→end= 42.5 (bucket 37-38)  steps=  455  ε=0.321  avg100=160.9
+[Ep  228]  start= 46.3→end= 47.8 (bucket 46-47)  steps=  152  ε=0.319  avg100=161.8
+[Ep  229]  start= 28.1→end= 30.1 (bucket 28-29)  steps=  205  ε=0.317  avg100=163.1
+[Ep  230]  start= 16.4→end= 17.8 (bucket 16-17)  steps=  144  ε=0.316  avg100=160.5
+[Ep  231]  start= 32.9→end= 35.3 (bucket 32-33)  steps=  245  ε=0.314  avg100=162.3
+[Ep  232]  start= 39.0→end= 41.3 (bucket 39-40)  steps=  232  ε=0.313  avg100=157.5
+[Ep  233]  start= 40.4→end= 41.4 (bucket 40-41)  steps=  101  ε=0.311  avg100=156.8
+[Ep  234]  start= 45.8→end= 46.5 (bucket 45-46)  steps=   66  ε=0.309  avg100=156.8
+[Ep  235]  start= 37.2→end= 40.6 (bucket 37-38)  steps=  335  ε=0.308  avg100=159.6
+[Ep  236]  start= 46.1→end= 47.2 (bucket 46-47)  steps=  110  ε=0.306  avg100=160.1
+[Ep  237]  start= 29.3→end= 30.6 (bucket 29-30)  steps=  130  ε=0.305  avg100=161.0
+[Ep  238]  start= 36.3→end= 37.2 (bucket 36-37)  steps=   90  ε=0.303  avg100=160.8
+[Ep  239]  start= 35.4→end= 36.2 (bucket 35-36)  steps=   77  ε=0.302  avg100=160.0
+[Ep  240]  start= 16.7→end= 17.5 (bucket 16-17)  steps=   83  ε=0.300  avg100=160.0
+[Ep  241]  start= 50.0→end= 50.0 (bucket 49-50)  steps=   36  ε=0.299  avg100=158.9
+[Ep  242]  start= 36.4→end= 37.6 (bucket 36-37)  steps=  115  ε=0.297  avg100=157.2
+[Ep  243]  start= 36.5→end= 37.1 (bucket 36-37)  steps=   56  ε=0.296  avg100=156.8
+[Ep  244]  start= 35.4→end= 35.8 (bucket 35-36)  steps=   31  ε=0.294  avg100=155.6
+[Ep  245]  start= 48.3→end= 48.6 (bucket 48-49)  steps=   30  ε=0.293  avg100=155.2
+[Ep  246]  start= 46.3→end= 50.0 (bucket 46-47)  steps=  508  ε=0.291  avg100=159.7
+[Ep  247]  start= 15.4→end= 17.3 (bucket 15-16)  steps=  190  ε=0.290  avg100=159.7
+[Ep  248]  start= 37.2→end= 39.4 (bucket 37-38)  steps=  228  ε=0.288  avg100=160.3
+[Ep  249]  start= 18.8→end= 25.8 (bucket 18-19)  steps=  692  ε=0.287  avg100=166.9
+[Ep  250]  start= 45.8→end= 46.2 (bucket 45-46)  steps=   39  ε=0.286  avg100=165.3
+[Ep  251]  start= 19.6→end= 23.1 (bucket 19-20)  steps=  353  ε=0.284  avg100=166.6
+[Ep  252]  start= 33.7→end= 35.4 (bucket 33-34)  steps=  165  ε=0.283  avg100=167.7
+[Ep  253]  start= 45.5→end= 46.7 (bucket 45-46)  steps=  114  ε=0.281  avg100=167.1
+[Ep  254]  start= 46.1→end= 47.8 (bucket 46-47)  steps=  168  ε=0.280  avg100=167.8
+[Ep  255]  start= 44.1→end= 44.8 (bucket 44-45)  steps=   69  ε=0.279  avg100=165.4
+[Ep  256]  start= 39.7→end= 41.2 (bucket 39-40)  steps=  147  ε=0.277  avg100=165.1
+[Ep  257]  start= 23.8→end= 26.1 (bucket 23-24)  steps=  229  ε=0.276  avg100=166.8
+[Ep  258]  start= 48.2→end= 49.8 (bucket 48-49)  steps=  161  ε=0.274  avg100=165.0
+[Ep  259]  start= 40.5→end= 41.5 (bucket 40-41)  steps=   97  ε=0.273  avg100=165.4
+[Ep  260]  start= 32.9→end= 37.0 (bucket 32-33)  steps=  406  ε=0.272  avg100=168.1
+[Ep  261]  start= 23.3→end= 24.6 (bucket 23-24)  steps=  128  ε=0.270  avg100=169.0
+[Ep  262]  start= 25.6→end= 26.2 (bucket 25-26)  steps=   54  ε=0.269  avg100=169.3
+[Ep  263]  start= 41.9→end= 43.4 (bucket 41-42)  steps=  147  ε=0.268  avg100=167.3
+[Ep  264]  start= 16.5→end= 17.3 (bucket 16-17)  steps=   83  ε=0.266  avg100=166.6
+[Ep  265]  start= 22.5→end= 27.1 (bucket 22-23)  steps=  463  ε=0.265  avg100=170.8
+[Ep  266]  start= 40.4→end= 45.6 (bucket 40-41)  steps=  517  ε=0.264  avg100=175.6
+[Ep  267]  start= 44.2→end= 48.2 (bucket 44-45)  steps=  391  ε=0.262  avg100=178.9
+[Ep  268]  start= 25.3→end= 28.2 (bucket 25-26)  steps=  292  ε=0.261  avg100=181.1
+[Ep  269]  start= 29.8→end= 31.1 (bucket 29-30)  steps=  127  ε=0.260  avg100=178.2
+[Ep  270]  start= 33.5→end= 35.0 (bucket 33-34)  steps=  149  ε=0.258  avg100=179.3
+[Ep  271]  start= 21.1→end= 22.0 (bucket 21-22)  steps=   95  ε=0.257  avg100=178.7
+[Ep  272]  start= 27.3→end= 28.9 (bucket 27-28)  steps=  154  ε=0.256  avg100=179.1
+[Ep  273]  start= 42.3→end= 45.2 (bucket 42-43)  steps=  291  ε=0.255  avg100=180.7
+[Ep  274]  start= 42.1→end= 44.1 (bucket 42-43)  steps=  197  ε=0.253  avg100=180.3
+[Ep  275]  start= 49.9→end= 50.0 (bucket 49-50)  steps=   56  ε=0.252  avg100=179.9
+[Ep  276]  start= 24.5→end= 26.0 (bucket 24-25)  steps=  152  ε=0.251  avg100=180.9
+[Ep  277]  start= 19.8→end= 22.3 (bucket 19-20)  steps=  247  ε=0.249  avg100=180.0
+[Ep  278]  start= 26.4→end= 26.7 (bucket 26-27)  steps=   39  ε=0.248  avg100=179.8
+[Ep  279]  start= 21.1→end= 29.6 (bucket 21-22)  steps=  846  ε=0.247  avg100=185.5
+[Ep  280]  start= 33.9→end= 37.6 (bucket 33-34)  steps=  372  ε=0.246  avg100=188.6
+[Ep  281]  start= 40.6→end= 43.1 (bucket 40-41)  steps=  249  ε=0.245  avg100=190.3
+[Ep  282]  start= 25.7→end= 26.6 (bucket 25-26)  steps=   92  ε=0.243  avg100=189.8
+[Ep  283]  start= 49.9→end= 50.0 (bucket 49-50)  steps=   42  ε=0.242  avg100=189.8
+[Ep  284]  start= 25.6→end= 26.0 (bucket 25-26)  steps=   38  ε=0.241  avg100=189.7
+[Ep  285]  start= 42.1→end= 43.9 (bucket 42-43)  steps=  178  ε=0.240  avg100=188.6
+[Ep  286]  start= 37.2→end= 40.0 (bucket 37-38)  steps=  281  ε=0.238  avg100=191.0
+[Ep  287]  start= 42.7→end= 43.1 (bucket 42-43)  steps=   47  ε=0.237  avg100=191.1
+[Ep  288]  start= 45.1→end= 45.7 (bucket 45-46)  steps=   63  ε=0.236  avg100=190.7
+[Ep  289]  start= 31.0→end= 32.2 (bucket 30-31)  steps=  126  ε=0.235  avg100=190.4
+[Ep  290]  start= 17.6→end= 18.6 (bucket 17-18)  steps=  100  ε=0.234  avg100=191.1
+[Ep  291]  start= 24.0→end= 25.8 (bucket 23-24)  steps=  182  ε=0.233  avg100=189.6
+[Ep  292]  start= 43.0→end= 43.3 (bucket 42-43)  steps=   34  ε=0.231  avg100=189.6
+[Ep  293]  start= 36.1→end= 39.7 (bucket 36-37)  steps=  360  ε=0.230  avg100=192.4
+[Ep  294]  start= 49.2→end= 50.0 (bucket 49-50)  steps=  115  ε=0.229  avg100=192.7
+[Ep  295]  start= 23.5→end= 23.9 (bucket 23-24)  steps=   41  ε=0.228  avg100=191.8
+[Ep  296]  start= 36.2→end= 40.5 (bucket 36-37)  steps=  426  ε=0.227  avg100=192.9
+[Ep  297]  start= 45.8→end= 50.0 (bucket 45-46)  steps= 1032  ε=0.226  avg100=202.8
+[Ep  298]  start= 44.8→end= 45.7 (bucket 44-45)  steps=   81  ε=0.225  avg100=200.3
+[Ep  299]  start= 15.1→end= 16.1 (bucket 15-16)  steps=  106  ε=0.223  avg100=196.0
+[Ep  300]  start= 38.3→end= 41.4 (bucket 38-39)  steps=  311  ε=0.222  avg100=197.1
+[Eval ep 300] median=288 mean=316 min=86 max=659  (best median 471)
+[Ep  301]  start= 26.0→end= 29.2 (bucket 26-27)  steps=  316  ε=0.221  avg100=199.4
+[Ep  302]  start= 31.5→end= 35.2 (bucket 31-32)  steps=  367  ε=0.220  avg100=202.6
+[Ep  303]  start= 34.8→end= 37.0 (bucket 34-35)  steps=  220  ε=0.219  avg100=203.3
+[Ep  304]  start= 26.3→end= 26.7 (bucket 26-27)  steps=   42  ε=0.218  avg100=203.3
+[Ep  305]  start= 16.8→end= 17.6 (bucket 16-17)  steps=   80  ε=0.217  avg100=202.7
+[Ep  306]  start= 29.6→end= 30.3 (bucket 29-30)  steps=   65  ε=0.216  avg100=202.8
+[Ep  307]  start= 16.8→end= 18.3 (bucket 16-17)  steps=  150  ε=0.215  avg100=202.9
+[Ep  308]  start= 49.6→end= 50.0 (bucket 49-50)  steps=  100  ε=0.214  avg100=202.8
+[Ep  309]  start= 34.9→end= 36.4 (bucket 34-35)  steps=  147  ε=0.212  avg100=203.0
+[Ep  310]  start= 33.3→end= 37.6 (bucket 33-34)  steps=  433  ε=0.211  avg100=206.1
+[Ep  311]  start= 22.9→end= 25.9 (bucket 22-23)  steps=  295  ε=0.210  avg100=208.0
+[Ep  312]  start= 20.4→end= 21.5 (bucket 20-21)  steps=  105  ε=0.209  avg100=208.1
+[Ep  313]  start= 17.7→end= 22.6 (bucket 17-18)  steps=  489  ε=0.208  avg100=209.4
+[Ep  314]  start= 25.1→end= 26.3 (bucket 25-26)  steps=  118  ε=0.207  avg100=208.1
+[Ep  315]  start= 18.0→end= 19.1 (bucket 18-19)  steps=  111  ε=0.206  avg100=207.4
+[Ep  316]  start= 35.6→end= 36.3 (bucket 35-36)  steps=   70  ε=0.205  avg100=206.3
+[Ep  317]  start= 20.0→end= 20.6 (bucket 20-21)  steps=   56  ε=0.204  avg100=206.3
+[Ep  318]  start= 44.5→end= 45.3 (bucket 44-45)  steps=   78  ε=0.203  avg100=202.9
+[Ep  319]  start= 48.0→end= 50.0 (bucket 48-49)  steps=  243  ε=0.202  avg100=204.4
+[Ep  320]  start= 49.3→end= 50.0 (bucket 49-50)  steps=  305  ε=0.201  avg100=205.3
+[Ep  321]  start= 24.5→end= 24.9 (bucket 24-25)  steps=   41  ε=0.200  avg100=204.5
+[Ep  322]  start= 34.1→end= 34.4 (bucket 34-35)  steps=   34  ε=0.199  avg100=202.2
+[Ep  323]  start= 27.5→end= 28.5 (bucket 27-28)  steps=  100  ε=0.198  avg100=198.2
+[Ep  324]  start= 25.7→end= 28.6 (bucket 25-26)  steps=  297  ε=0.197  avg100=198.9
+[Ep  325]  start= 16.2→end= 18.1 (bucket 16-17)  steps=  197  ε=0.196  avg100=196.3
+[Ep  326]  start= 23.3→end= 31.2 (bucket 23-24)  steps=  796  ε=0.195  avg100=202.2
+[Ep  327]  start= 42.0→end= 43.2 (bucket 41-42)  steps=  117  ε=0.194  avg100=198.8
+[Ep  328]  start= 46.1→end= 46.4 (bucket 46-47)  steps=   30  ε=0.193  avg100=197.6
+[Ep  329]  start= 29.6→end= 31.4 (bucket 29-30)  steps=  182  ε=0.192  avg100=197.3
+[Ep  330]  start= 19.7→end= 23.2 (bucket 19-20)  steps=  354  ε=0.191  avg100=199.4
+[Ep  331]  start= 42.7→end= 43.1 (bucket 42-43)  steps=   38  ε=0.190  avg100=197.4
+[Ep  332]  start= 48.2→end= 50.0 (bucket 48-49)  steps=  407  ε=0.189  avg100=199.1
+[Ep  333]  start= 18.0→end= 25.4 (bucket 18-19)  steps=  741  ε=0.188  avg100=205.5
+[Ep  334]  start= 29.0→end= 35.6 (bucket 29-30)  steps=  663  ε=0.187  avg100=211.5
+[Ep  335]  start= 21.5→end= 25.3 (bucket 21-22)  steps=  379  ε=0.187  avg100=211.9
+[Ep  336]  start= 42.2→end= 43.5 (bucket 42-43)  steps=  135  ε=0.186  avg100=212.2
+[Ep  337]  start= 21.3→end= 25.9 (bucket 21-22)  steps=  458  ε=0.185  avg100=215.5
+[Ep  338]  start= 47.5→end= 48.0 (bucket 47-48)  steps=   54  ε=0.184  avg100=215.1
+[Ep  339]  start= 43.0→end= 46.0 (bucket 42-43)  steps=  301  ε=0.183  avg100=217.3
+[Ep  340]  start= 24.0→end= 29.9 (bucket 23-24)  steps=  595  ε=0.182  avg100=222.5
+[Ep  341]  start= 35.9→end= 36.9 (bucket 35-36)  steps=  106  ε=0.181  avg100=223.2
+[Ep  342]  start= 22.2→end= 23.9 (bucket 22-23)  steps=  171  ε=0.180  avg100=223.7
+[Ep  343]  start= 45.2→end= 45.5 (bucket 45-46)  steps=   29  ε=0.179  avg100=223.5
+[Ep  344]  start= 36.4→end= 37.2 (bucket 36-37)  steps=   78  ε=0.178  avg100=223.9
+[Ep  345]  start= 31.8→end= 32.6 (bucket 31-32)  steps=   77  ε=0.177  avg100=224.4
+[Ep  346]  start= 49.6→end= 50.0 (bucket 49-50)  steps=  363  ε=0.177  avg100=222.9
+[Ep  347]  start= 46.5→end= 48.1 (bucket 46-47)  steps=  165  ε=0.176  avg100=222.7
+[Ep  348]  start= 49.6→end= 49.9 (bucket 49-50)  steps=   28  ε=0.175  avg100=220.7
+[Ep  349]  start= 43.3→end= 47.4 (bucket 43-44)  steps=  410  ε=0.174  avg100=217.9
+[Ep  350]  start= 33.0→end= 33.8 (bucket 32-33)  steps=   77  ε=0.173  avg100=218.3
+[Ep  351]  start= 49.4→end= 49.6 (bucket 49-50)  steps=   25  ε=0.172  avg100=215.0
+[Ep  352]  start= 25.4→end= 28.3 (bucket 25-26)  steps=  298  ε=0.171  avg100=216.3
+[Ep  353]  start= 21.9→end= 23.7 (bucket 21-22)  steps=  181  ε=0.170  avg100=217.0
+[Ep  354]  start= 29.4→end= 31.2 (bucket 29-30)  steps=  174  ε=0.170  avg100=217.0
+[Ep  355]  start= 39.6→end= 40.5 (bucket 39-40)  steps=   88  ε=0.169  avg100=217.2
+[Ep  356]  start= 16.6→end= 20.0 (bucket 16-17)  steps=  337  ε=0.168  avg100=219.1
+[Ep  357]  start= 25.7→end= 26.8 (bucket 25-26)  steps=  105  ε=0.167  avg100=217.9
+[Ep  358]  start= 16.6→end= 25.3 (bucket 16-17)  steps=  866  ε=0.166  avg100=224.9
+[Ep  359]  start= 25.6→end= 26.3 (bucket 25-26)  steps=   69  ε=0.165  avg100=224.7
+[Ep  360]  start= 17.2→end= 18.1 (bucket 17-18)  steps=   92  ε=0.165  avg100=221.5
+[Ep  361]  start= 34.6→end= 35.0 (bucket 34-35)  steps=   34  ε=0.164  avg100=220.6
+[Ep  362]  start= 40.1→end= 40.6 (bucket 40-41)  steps=   54  ε=0.163  avg100=220.6
+[Ep  363]  start= 40.3→end= 40.9 (bucket 40-41)  steps=   62  ε=0.162  avg100=219.7
+[Ep  364]  start= 40.0→end= 41.3 (bucket 40-41)  steps=  130  ε=0.161  avg100=220.2
+[Ep  365]  start= 35.1→end= 35.9 (bucket 35-36)  steps=   83  ε=0.160  avg100=216.4
+[Ep  366]  start= 39.2→end= 39.8 (bucket 39-40)  steps=   65  ε=0.160  avg100=211.9
+[Ep  367]  start= 28.4→end= 28.9 (bucket 28-29)  steps=   50  ε=0.159  avg100=208.5
+[Ep  368]  start= 28.5→end= 30.7 (bucket 28-29)  steps=  227  ε=0.158  avg100=207.8
+[Ep  369]  start= 39.3→end= 39.7 (bucket 39-40)  steps=   36  ε=0.157  avg100=206.9
+[Ep  370]  start= 48.8→end= 49.1 (bucket 48-49)  steps=   31  ε=0.157  avg100=205.7
+[Ep  371]  start= 49.4→end= 50.0 (bucket 49-50)  steps=  127  ε=0.156  avg100=206.1
+[Ep  372]  start= 47.1→end= 49.6 (bucket 47-48)  steps=  246  ε=0.155  avg100=207.0
+[Ep  373]  start= 44.9→end= 46.2 (bucket 44-45)  steps=  139  ε=0.154  avg100=205.4
+[Ep  374]  start= 30.1→end= 32.2 (bucket 30-31)  steps=  211  ε=0.153  avg100=205.6
+[Ep  375]  start= 30.7→end= 34.1 (bucket 30-31)  steps=  338  ε=0.153  avg100=208.4
+[Ep  376]  start= 40.5→end= 40.8 (bucket 40-41)  steps=   28  ε=0.152  avg100=207.2
+[Ep  377]  start= 21.4→end= 24.0 (bucket 21-22)  steps=  265  ε=0.151  avg100=207.3
+[Ep  378]  start= 49.9→end= 50.0 (bucket 49-50)  steps=  104  ε=0.150  avg100=208.0
+[Ep  379]  start= 29.9→end= 30.3 (bucket 29-30)  steps=   45  ε=0.150  avg100=200.0
+[Ep  380]  start= 40.2→end= 41.1 (bucket 40-41)  steps=   90  ε=0.149  avg100=197.2
+[Ep  381]  start= 44.4→end= 47.2 (bucket 44-45)  steps=  284  ε=0.148  avg100=197.5
+[Ep  382]  start= 19.8→end= 22.8 (bucket 19-20)  steps=  298  ε=0.147  avg100=199.6
+[Ep  383]  start= 28.8→end= 32.7 (bucket 28-29)  steps=  389  ε=0.147  avg100=203.1
+[Ep  384]  start= 26.1→end= 28.2 (bucket 26-27)  steps=  203  ε=0.146  avg100=204.7
+[Ep  385]  start= 21.7→end= 22.3 (bucket 21-22)  steps=   62  ε=0.145  avg100=203.5
+[Ep  386]  start= 42.4→end= 43.9 (bucket 42-43)  steps=  142  ε=0.144  avg100=202.2
+[Ep  387]  start= 44.3→end= 46.2 (bucket 44-45)  steps=  194  ε=0.144  avg100=203.6
+[Ep  388]  start= 42.9→end= 46.3 (bucket 42-43)  steps=  340  ε=0.143  avg100=206.4
+[Ep  389]  start= 17.0→end= 18.1 (bucket 17-18)  steps=  103  ε=0.142  avg100=206.2
+[Ep  390]  start= 20.7→end= 21.6 (bucket 20-21)  steps=   92  ε=0.142  avg100=206.1
+[Ep  391]  start= 48.3→end= 50.0 (bucket 48-49)  steps=  366  ε=0.141  avg100=207.9
+[Ep  392]  start= 19.0→end= 19.6 (bucket 19-20)  steps=   59  ε=0.140  avg100=208.2
+[Ep  393]  start= 30.4→end= 34.3 (bucket 30-31)  steps=  383  ε=0.139  avg100=208.4
+[Ep  394]  start= 40.7→end= 41.0 (bucket 40-41)  steps=   34  ε=0.139  avg100=207.6
+[Ep  395]  start= 37.5→end= 40.3 (bucket 37-38)  steps=  273  ε=0.138  avg100=209.9
+[Ep  396]  start= 47.6→end= 48.0 (bucket 47-48)  steps=   42  ε=0.137  avg100=206.1
+[Ep  397]  start= 49.1→end= 50.0 (bucket 49-50)  steps=  106  ε=0.137  avg100=196.8
+[Ep  398]  start= 24.5→end= 26.7 (bucket 24-25)  steps=  220  ε=0.136  avg100=198.2
+[Ep  399]  start= 36.2→end= 38.7 (bucket 36-37)  steps=  249  ε=0.135  avg100=199.6
+[Ep  400]  start= 16.9→end= 18.7 (bucket 16-17)  steps=  184  ε=0.135  avg100=198.4
+[Agent] Saved to checkpoints/exp_gamma95/dino_vision_ep400.pth
+
+── Curriculum scores ──
+  [15-16]: avg=157.5
+  [16-17]: avg=286.5
+  [17-18]: avg=149.5
+  [18-19]: avg=310.5
+  [19-20]: avg=202.3
+  [20-21]: avg=107.6
+  [21-22]: avg=249.9
+  [22-23]: avg=201.4
+  [23-24]: avg=336.7
+  [24-25]: avg=113.1
+  [25-26]: avg=142.7
+  [26-27]: avg=139.0
+  [27-28]: avg=175.0
+  [28-29]: avg=214.9
+  [29-30]: avg=192.7
+  [30-31]: avg=209.6
+  [31-32]: avg=160.4
+  [32-33]: avg=191.1
+  [33-34]: avg=263.5
+  [34-35]: avg=136.9
+  [35-36]: avg=89.1
+  [36-37]: avg=194.6
+  [37-38]: avg=232.9
+  [38-39]: avg=159.4
+  [39-40]: avg=113.1
+  [40-41]: avg=97.3
+  [41-42]: avg=163.3
+  [42-43]: avg=187.6
+  [43-44]: avg=203.8
+  [44-45]: avg=183.6
+  [45-46]: avg=219.4
+  [46-47]: avg=153.8
+  [47-48]: avg=138.1
+  [48-49]: avg=193.8
+  [49-50]: avg=116.3
+[Eval ep 400] median=166 mean=341 min=77 max=1556  (best median 471)
+[Ep  401]  start= 22.8→end= 24.9 (bucket 22-23)  steps=  207  ε=0.134  avg100=197.3
+[Ep  402]  start= 40.1→end= 45.5 (bucket 40-41)  steps=  544  ε=0.133  avg100=199.0
+[Ep  403]  start= 17.8→end= 18.7 (bucket 17-18)  steps=   92  ε=0.133  avg100=197.8
+[Ep  404]  start= 17.0→end= 17.7 (bucket 17-18)  steps=   70  ε=0.132  avg100=198.0
+[Ep  405]  start= 38.3→end= 42.0 (bucket 38-39)  steps=  365  ε=0.131  avg100=200.9
+[Ep  406]  start= 41.9→end= 43.4 (bucket 41-42)  steps=  148  ε=0.131  avg100=201.7
+[Ep  407]  start= 41.6→end= 45.9 (bucket 41-42)  steps=  433  ε=0.130  avg100=204.6
+[Ep  408]  start= 20.0→end= 20.5 (bucket 19-20)  steps=   54  ε=0.129  avg100=204.1
+[Ep  409]  start= 19.9→end= 21.7 (bucket 19-20)  steps=  174  ε=0.129  avg100=204.4
+[Ep  410]  start= 34.4→end= 35.8 (bucket 34-35)  steps=  142  ε=0.128  avg100=201.4
+[Ep  411]  start= 31.6→end= 32.6 (bucket 31-32)  steps=   96  ε=0.127  avg100=199.5
+[Ep  412]  start= 49.6→end= 50.0 (bucket 49-50)  steps=  453  ε=0.127  avg100=202.9
+[Ep  413]  start= 17.9→end= 22.6 (bucket 17-18)  steps=  467  ε=0.126  avg100=202.7
+[Ep  414]  start= 33.0→end= 36.1 (bucket 32-33)  steps=  314  ε=0.126  avg100=204.7
+[Ep  415]  start= 18.0→end= 19.0 (bucket 17-18)  steps=  104  ε=0.125  avg100=204.6
+[Ep  416]  start= 20.7→end= 21.3 (bucket 20-21)  steps=   60  ε=0.124  avg100=204.5
+[Ep  417]  start= 41.9→end= 44.0 (bucket 41-42)  steps=  211  ε=0.124  avg100=206.1
+[Ep  418]  start= 17.7→end= 18.3 (bucket 17-18)  steps=   62  ε=0.123  avg100=205.9
+[Ep  419]  start= 15.5→end= 16.3 (bucket 15-16)  steps=   81  ε=0.122  avg100=204.3
+[Ep  420]  start= 27.9→end= 29.8 (bucket 27-28)  steps=  193  ε=0.122  avg100=203.2
+[Ep  421]  start= 35.9→end= 36.3 (bucket 35-36)  steps=   39  ε=0.121  avg100=203.1
+[Ep  422]  start= 49.6→end= 50.0 (bucket 49-50)  steps=  105  ε=0.121  avg100=203.8
+[Ep  423]  start= 35.2→end= 40.4 (bucket 35-36)  steps=  518  ε=0.120  avg100=208.0
+[Ep  424]  start= 20.8→end= 22.4 (bucket 20-21)  steps=  168  ε=0.119  avg100=206.7
+[Ep  425]  start= 41.1→end= 41.7 (bucket 41-42)  steps=   67  ε=0.119  avg100=205.4
+[Ep  426]  start= 47.3→end= 48.3 (bucket 47-48)  steps=   99  ε=0.118  avg100=198.5
+[Ep  427]  start= 15.5→end= 21.4 (bucket 15-16)  steps=  588  ε=0.118  avg100=203.2
+[Ep  428]  start= 29.0→end= 30.8 (bucket 28-29)  steps=  188  ε=0.117  avg100=204.8
+[Ep  429]  start= 26.7→end= 29.4 (bucket 26-27)  steps=  272  ε=0.116  avg100=205.7
+[Ep  430]  start= 32.6→end= 37.6 (bucket 32-33)  steps=  499  ε=0.116  avg100=207.1
+[Ep  431]  start= 17.3→end= 22.2 (bucket 17-18)  steps=  495  ε=0.115  avg100=211.7
+[Ep  432]  start= 30.2→end= 31.0 (bucket 30-31)  steps=   75  ε=0.115  avg100=208.4
+[Ep  433]  start= 19.2→end= 20.8 (bucket 19-20)  steps=  156  ε=0.114  avg100=202.5
+[Ep  434]  start= 23.0→end= 24.4 (bucket 22-23)  steps=  145  ε=0.114  avg100=197.3
+[Ep  435]  start= 20.2→end= 20.9 (bucket 20-21)  steps=   79  ε=0.113  avg100=194.3
+[Ep  436]  start= 46.7→end= 46.9 (bucket 46-47)  steps=   25  ε=0.112  avg100=193.2
+[Ep  437]  start= 45.1→end= 46.4 (bucket 45-46)  steps=  132  ε=0.112  avg100=190.0
+[Ep  438]  start= 22.0→end= 22.8 (bucket 21-22)  steps=   87  ε=0.111  avg100=190.3
+[Ep  439]  start= 18.8→end= 19.4 (bucket 18-19)  steps=   64  ε=0.111  avg100=187.9
+[Ep  440]  start= 26.7→end= 27.2 (bucket 26-27)  steps=   54  ε=0.110  avg100=182.5
+[Ep  441]  start= 24.6→end= 25.7 (bucket 24-25)  steps=  113  ε=0.110  avg100=182.6
+[Ep  442]  start= 45.4→end= 50.0 (bucket 45-46)  steps=  590  ε=0.109  avg100=186.8
+[Ep  443]  start= 39.0→end= 39.3 (bucket 39-40)  steps=   26  ε=0.109  avg100=186.8
+[Ep  444]  start= 41.0→end= 41.6 (bucket 41-42)  steps=   54  ε=0.108  avg100=186.5
+[Ep  445]  start= 20.5→end= 23.5 (bucket 20-21)  steps=  307  ε=0.107  avg100=188.8
+[Ep  446]  start= 34.4→end= 35.2 (bucket 34-35)  steps=   88  ε=0.107  avg100=186.1
+[Ep  447]  start= 31.6→end= 33.1 (bucket 31-32)  steps=  147  ε=0.106  avg100=185.9
+[Ep  448]  start= 26.8→end= 29.5 (bucket 26-27)  steps=  265  ε=0.106  avg100=188.2
+[Ep  449]  start= 25.1→end= 26.7 (bucket 25-26)  steps=  162  ε=0.105  avg100=185.8
+[Ep  450]  start= 47.1→end= 47.6 (bucket 47-48)  steps=   52  ε=0.105  avg100=185.5
+[Ep  451]  start= 33.9→end= 36.7 (bucket 33-34)  steps=  282  ε=0.104  avg100=188.1
+[Ep  452]  start= 27.6→end= 31.6 (bucket 27-28)  steps=  402  ε=0.104  avg100=189.1
+[Ep  453]  start= 25.7→end= 26.9 (bucket 25-26)  steps=  124  ε=0.103  avg100=188.6
+[Ep  454]  start= 45.2→end= 47.5 (bucket 45-46)  steps=  232  ε=0.103  avg100=189.1
+[Ep  455]  start= 48.4→end= 49.0 (bucket 48-49)  steps=   62  ε=0.102  avg100=188.9
+[Ep  456]  start= 48.8→end= 50.0 (bucket 48-49)  steps=  231  ε=0.102  avg100=187.8
+[Ep  457]  start= 49.0→end= 50.0 (bucket 48-49)  steps=  141  ε=0.101  avg100=188.2
+[Ep  458]  start= 49.2→end= 50.0 (bucket 49-50)  steps=   88  ε=0.101  avg100=180.4
+[Ep  459]  start= 43.4→end= 43.9 (bucket 43-44)  steps=   46  ε=0.100  avg100=180.2
+[Ep  460]  start= 43.0→end= 48.9 (bucket 43-44)  steps=  589  ε=0.100  avg100=185.1
+[Ep  461]  start= 17.2→end= 18.5 (bucket 17-18)  steps=  134  ε=0.099  avg100=186.1
+[Ep  462]  start= 37.1→end= 37.5 (bucket 37-38)  steps=   35  ε=0.099  avg100=185.9
+[Ep  463]  start= 49.9→end= 50.0 (bucket 49-50)  steps=   67  ε=0.098  avg100=186.0
+[Ep  464]  start= 24.3→end= 26.4 (bucket 24-25)  steps=  216  ε=0.098  avg100=186.9
+[Ep  465]  start= 24.9→end= 26.1 (bucket 24-25)  steps=  114  ε=0.097  avg100=187.2
+[Ep  466]  start= 36.8→end= 38.8 (bucket 36-37)  steps=  201  ε=0.097  avg100=188.5
+[Ep  467]  start= 40.7→end= 42.7 (bucket 40-41)  steps=  200  ε=0.096  avg100=190.0
+[Ep  468]  start= 29.0→end= 29.6 (bucket 29-30)  steps=   63  ε=0.096  avg100=188.4
+[Ep  469]  start= 35.1→end= 35.5 (bucket 35-36)  steps=   45  ε=0.095  avg100=188.5
+[Ep  470]  start= 47.8→end= 48.4 (bucket 47-48)  steps=   59  ε=0.095  avg100=188.8
+[Ep  471]  start= 40.0→end= 40.9 (bucket 40-41)  steps=   84  ε=0.094  avg100=188.3
+[Ep  472]  start= 31.0→end= 33.5 (bucket 30-31)  steps=  255  ε=0.094  avg100=188.4
+[Ep  473]  start= 44.0→end= 44.3 (bucket 43-44)  steps=   31  ε=0.093  avg100=187.3
+[Ep  474]  start= 17.4→end= 19.0 (bucket 17-18)  steps=  154  ε=0.093  avg100=186.8
+[Ep  475]  start= 22.2→end= 30.4 (bucket 22-23)  steps=  820  ε=0.092  avg100=191.6
+[Ep  476]  start= 15.1→end= 24.1 (bucket 15-16)  steps=  905  ε=0.092  avg100=200.4
+[Ep  477]  start= 42.2→end= 43.0 (bucket 42-43)  steps=   80  ε=0.092  avg100=198.5
+[Ep  478]  start= 18.9→end= 20.6 (bucket 18-19)  steps=  165  ε=0.091  avg100=199.1
+[Ep  479]  start= 38.0→end= 38.4 (bucket 37-38)  steps=   41  ε=0.091  avg100=199.1
+[Ep  480]  start= 46.6→end= 47.0 (bucket 46-47)  steps=   39  ε=0.090  avg100=198.6
+[Ep  481]  start= 26.0→end= 32.9 (bucket 25-26)  steps=  688  ε=0.090  avg100=202.6
+[Ep  482]  start= 36.2→end= 37.6 (bucket 36-37)  steps=  137  ε=0.089  avg100=201.0
+[Ep  483]  start= 34.2→end= 36.4 (bucket 34-35)  steps=  213  ε=0.089  avg100=199.2
+[Ep  484]  start= 16.0→end= 19.8 (bucket 15-16)  steps=  389  ε=0.088  avg100=201.1
+[Ep  485]  start= 44.6→end= 45.6 (bucket 44-45)  steps=   97  ε=0.088  avg100=201.4
+[Ep  486]  start= 41.2→end= 42.2 (bucket 41-42)  steps=  100  ε=0.088  avg100=201.0
+[Ep  487]  start= 45.7→end= 50.0 (bucket 45-46)  steps=  456  ε=0.087  avg100=203.7
+[Ep  488]  start= 15.6→end= 16.9 (bucket 15-16)  steps=  138  ε=0.087  avg100=201.6
+[Ep  489]  start= 20.1→end= 21.3 (bucket 20-21)  steps=  118  ε=0.086  avg100=201.8
+[Ep  490]  start= 17.2→end= 18.4 (bucket 17-18)  steps=  124  ε=0.086  avg100=202.1
+[Ep  491]  start= 21.7→end= 22.7 (bucket 21-22)  steps=  101  ε=0.085  avg100=199.4
+[Ep  492]  start= 37.4→end= 40.6 (bucket 37-38)  steps=  320  ε=0.085  avg100=202.1
+[Ep  493]  start= 41.2→end= 42.3 (bucket 41-42)  steps=  113  ε=0.084  avg100=199.4
+[Ep  494]  start= 27.4→end= 32.0 (bucket 27-28)  steps=  457  ε=0.084  avg100=203.6
+[Ep  495]  start= 46.7→end= 47.3 (bucket 46-47)  steps=   66  ε=0.084  avg100=201.5
+[Ep  496]  start= 46.9→end= 50.0 (bucket 46-47)  steps=  519  ε=0.083  avg100=206.3
+[Ep  497]  start= 39.0→end= 40.3 (bucket 38-39)  steps=  138  ε=0.083  avg100=206.6
+[Ep  498]  start= 48.2→end= 50.0 (bucket 48-49)  steps=  604  ε=0.082  avg100=210.4
+[Ep  499]  start= 38.4→end= 40.0 (bucket 38-39)  steps=  160  ε=0.082  avg100=209.6
+[Ep  500]  start= 29.2→end= 31.5 (bucket 29-30)  steps=  233  ε=0.082  avg100=210.1
+[Eval ep 500] median=372 mean=408 min=72 max=1087  (best median 471)
+[Ep  501]  start= 26.1→end= 33.7 (bucket 26-27)  steps=  756  ε=0.081  avg100=215.5
+[Ep  502]  start= 30.8→end= 32.3 (bucket 30-31)  steps=  144  ε=0.081  avg100=211.5
+[Ep  503]  start= 37.4→end= 39.4 (bucket 37-38)  steps=  198  ε=0.080  avg100=212.6
+[Ep  504]  start= 16.2→end= 17.3 (bucket 16-17)  steps=  115  ε=0.080  avg100=213.1
+[Ep  505]  start= 22.8→end= 25.4 (bucket 22-23)  steps=  262  ε=0.080  avg100=212.0
+[Ep  506]  start= 21.0→end= 21.5 (bucket 20-21)  steps=   50  ε=0.079  avg100=211.0
+[Ep  507]  start= 37.3→end= 37.7 (bucket 37-38)  steps=   44  ε=0.079  avg100=207.2
+[Ep  508]  start= 21.9→end= 23.4 (bucket 21-22)  steps=  146  ε=0.078  avg100=208.1
+[Ep  509]  start= 44.5→end= 45.1 (bucket 44-45)  steps=   59  ε=0.078  avg100=206.9
+[Ep  510]  start= 35.1→end= 36.4 (bucket 35-36)  steps=  134  ε=0.078  avg100=206.8
+[Ep  511]  start= 42.8→end= 46.1 (bucket 42-43)  steps=  326  ε=0.077  avg100=209.1
+[Ep  512]  start= 47.7→end= 48.5 (bucket 47-48)  steps=   81  ε=0.077  avg100=205.4
+[Ep  513]  start= 19.2→end= 19.8 (bucket 19-20)  steps=   65  ε=0.076  avg100=201.4
+[Ep  514]  start= 27.0→end= 27.7 (bucket 27-28)  steps=   68  ε=0.076  avg100=198.9
+[Ep  515]  start= 47.1→end= 50.0 (bucket 47-48)  steps=  287  ε=0.076  avg100=200.8
+[Ep  516]  start= 23.6→end= 24.5 (bucket 23-24)  steps=   88  ε=0.075  avg100=201.1
+[Ep  517]  start= 44.3→end= 44.6 (bucket 44-45)  steps=   31  ε=0.075  avg100=199.2
+[Ep  518]  start= 49.8→end= 50.0 (bucket 49-50)  steps=  207  ε=0.075  avg100=200.7
+[Ep  519]  start= 47.9→end= 49.4 (bucket 47-48)  steps=  154  ε=0.074  avg100=201.4
+[Ep  520]  start= 47.7→end= 48.4 (bucket 47-48)  steps=   61  ε=0.074  avg100=200.1
+[Ep  521]  start= 23.4→end= 26.1 (bucket 23-24)  steps=  272  ε=0.073  avg100=202.4
+[Ep  522]  start= 21.1→end= 22.0 (bucket 21-22)  steps=   86  ε=0.073  avg100=202.2
+[Ep  523]  start= 46.0→end= 46.5 (bucket 46-47)  steps=   47  ε=0.073  avg100=197.5
+[Ep  524]  start= 39.5→end= 40.9 (bucket 39-40)  steps=  141  ε=0.072  avg100=197.3
+[Ep  525]  start= 38.0→end= 38.5 (bucket 38-39)  steps=   50  ε=0.072  avg100=197.1
+[Ep  526]  start= 24.5→end= 29.8 (bucket 24-25)  steps=  535  ε=0.072  avg100=201.5
+[Ep  527]  start= 34.5→end= 36.2 (bucket 34-35)  steps=  170  ε=0.071  avg100=197.3
+[Ep  528]  start= 27.1→end= 32.6 (bucket 27-28)  steps=  553  ε=0.071  avg100=200.9
+[Ep  529]  start= 15.9→end= 19.1 (bucket 15-16)  steps=  319  ε=0.071  avg100=201.4
+[Ep  530]  start= 44.1→end= 45.3 (bucket 44-45)  steps=  128  ε=0.070  avg100=197.7
+[Ep  531]  start= 24.7→end= 28.2 (bucket 24-25)  steps=  346  ε=0.070  avg100=196.2
+[Ep  532]  start= 35.7→end= 39.3 (bucket 35-36)  steps=  358  ε=0.069  avg100=199.0
+[Ep  533]  start= 34.6→end= 36.1 (bucket 34-35)  steps=  154  ε=0.069  avg100=199.0
+[Ep  534]  start= 47.2→end= 50.0 (bucket 47-48)  steps=  395  ε=0.069  avg100=201.5
+[Ep  535]  start= 45.5→end= 46.0 (bucket 45-46)  steps=   55  ε=0.068  avg100=201.3
+[Ep  536]  start= 41.3→end= 43.5 (bucket 41-42)  steps=  217  ε=0.068  avg100=203.2
+[Ep  537]  start= 15.6→end= 19.1 (bucket 15-16)  steps=  349  ε=0.068  avg100=205.4
+[Ep  538]  start= 40.5→end= 42.2 (bucket 40-41)  steps=  175  ε=0.067  avg100=206.2
+[Ep  539]  start= 26.9→end= 28.1 (bucket 26-27)  steps=  117  ε=0.067  avg100=206.8
+[Ep  540]  start= 49.5→end= 49.8 (bucket 49-50)  steps=   25  ε=0.067  avg100=206.5
+[Ep  541]  start= 47.9→end= 48.4 (bucket 47-48)  steps=   57  ε=0.066  avg100=205.9
+[Ep  542]  start= 19.8→end= 20.8 (bucket 19-20)  steps=   97  ε=0.066  avg100=201.0
+[Ep  543]  start= 22.9→end= 24.2 (bucket 22-23)  steps=  129  ε=0.066  avg100=202.0
+[Ep  544]  start= 15.8→end= 19.3 (bucket 15-16)  steps=  345  ε=0.065  avg100=204.9
+[Ep  545]  start= 20.3→end= 22.9 (bucket 20-21)  steps=  256  ε=0.065  avg100=204.4
+[Ep  546]  start= 49.5→end= 50.0 (bucket 49-50)  steps=  197  ε=0.065  avg100=205.5
+[Ep  547]  start= 30.8→end= 32.7 (bucket 30-31)  steps=  196  ε=0.064  avg100=206.0
+[Ep  548]  start= 31.5→end= 33.0 (bucket 31-32)  steps=  157  ε=0.064  avg100=204.9
+[Ep  549]  start= 44.1→end= 45.6 (bucket 44-45)  steps=  145  ε=0.064  avg100=204.8
+[Ep  550]  start= 21.7→end= 22.3 (bucket 21-22)  steps=   58  ε=0.063  avg100=204.8
+[Ep  551]  start= 20.1→end= 22.8 (bucket 20-21)  steps=  268  ε=0.063  avg100=204.7
+[Ep  552]  start= 43.6→end= 44.2 (bucket 43-44)  steps=   62  ε=0.063  avg100=201.3
+[Ep  553]  start= 16.8→end= 17.7 (bucket 16-17)  steps=   93  ε=0.063  avg100=201.0
+[Ep  554]  start= 39.3→end= 43.0 (bucket 39-40)  steps=  372  ε=0.062  avg100=202.4
+[Ep  555]  start= 41.0→end= 41.7 (bucket 40-41)  steps=   72  ε=0.062  avg100=202.5
+[Ep  556]  start= 27.0→end= 29.3 (bucket 26-27)  steps=  231  ε=0.062  avg100=202.5
+[Ep  557]  start= 35.4→end= 36.5 (bucket 35-36)  steps=  110  ε=0.061  avg100=202.2
+[Ep  558]  start= 41.0→end= 42.0 (bucket 40-41)  steps=  107  ε=0.061  avg100=202.3
+[Ep  559]  start= 45.2→end= 46.8 (bucket 45-46)  steps=  156  ε=0.061  avg100=203.4
+[Ep  560]  start= 31.8→end= 32.9 (bucket 31-32)  steps=  115  ε=0.060  avg100=198.7
+[Ep  561]  start= 23.8→end= 24.3 (bucket 23-24)  steps=   52  ε=0.060  avg100=197.9
+[Ep  562]  start= 19.4→end= 20.5 (bucket 19-20)  steps=  113  ε=0.060  avg100=198.7
+[Ep  563]  start= 30.4→end= 31.2 (bucket 30-31)  steps=   80  ε=0.059  avg100=198.8
+[Ep  564]  start= 34.3→end= 37.1 (bucket 34-35)  steps=  276  ε=0.059  avg100=199.4
+[Ep  565]  start= 42.0→end= 42.3 (bucket 41-42)  steps=   35  ε=0.059  avg100=198.6
+[Ep  566]  start= 40.0→end= 40.3 (bucket 39-40)  steps=   31  ε=0.059  avg100=196.9
+[Ep  567]  start= 32.8→end= 37.0 (bucket 32-33)  steps=  417  ε=0.058  avg100=199.1
+[Ep  568]  start= 29.5→end= 31.0 (bucket 29-30)  steps=  147  ε=0.058  avg100=199.9
+[Ep  569]  start= 27.6→end= 30.4 (bucket 27-28)  steps=  278  ε=0.058  avg100=202.2
+[Ep  570]  start= 49.4→end= 49.9 (bucket 49-50)  steps=   53  ε=0.057  avg100=202.2
+[Ep  571]  start= 20.5→end= 23.9 (bucket 20-21)  steps=  337  ε=0.057  avg100=204.7
+[Ep  572]  start= 37.9→end= 40.8 (bucket 37-38)  steps=  295  ε=0.057  avg100=205.1
+[Ep  573]  start= 31.8→end= 32.2 (bucket 31-32)  steps=   40  ε=0.057  avg100=205.2
+[Ep  574]  start= 45.4→end= 45.7 (bucket 45-46)  steps=   32  ε=0.056  avg100=204.0
+[Ep  575]  start= 27.6→end= 28.2 (bucket 27-28)  steps=   63  ε=0.056  avg100=196.4
+[Ep  576]  start= 32.8→end= 34.7 (bucket 32-33)  steps=  189  ε=0.056  avg100=189.2
+[Ep  577]  start= 43.2→end= 46.5 (bucket 43-44)  steps=  327  ε=0.055  avg100=191.7
+[Ep  578]  start= 22.7→end= 27.2 (bucket 22-23)  steps=  446  ε=0.055  avg100=194.5
+[Ep  579]  start= 28.7→end= 34.4 (bucket 28-29)  steps=  569  ε=0.055  avg100=199.8
+[Ep  580]  start= 31.4→end= 32.0 (bucket 31-32)  steps=   60  ε=0.055  avg100=200.0
+[Ep  581]  start= 30.3→end= 33.9 (bucket 30-31)  steps=  365  ε=0.054  avg100=196.8
+[Ep  582]  start= 39.5→end= 41.1 (bucket 39-40)  steps=  157  ε=0.054  avg100=197.0
+[Ep  583]  start= 21.6→end= 26.7 (bucket 21-22)  steps=  506  ε=0.054  avg100=199.9
+[Ep  584]  start= 48.5→end= 50.0 (bucket 48-49)  steps=  893  ε=0.054  avg100=205.0
+[Ep  585]  start= 47.2→end= 47.5 (bucket 47-48)  steps=   33  ε=0.053  avg100=204.3
+[Ep  586]  start= 30.4→end= 31.3 (bucket 30-31)  steps=   88  ε=0.053  avg100=204.2
+[Ep  587]  start= 39.3→end= 41.2 (bucket 39-40)  steps=  187  ε=0.053  avg100=201.5
+[Ep  588]  start= 32.8→end= 34.0 (bucket 32-33)  steps=  121  ε=0.052  avg100=201.3
+[Ep  589]  start= 42.8→end= 44.0 (bucket 42-43)  steps=  117  ε=0.052  avg100=201.3
+[Ep  590]  start= 45.0→end= 45.4 (bucket 44-45)  steps=   40  ε=0.052  avg100=200.5
+[Ep  591]  start= 21.9→end= 22.4 (bucket 21-22)  steps=   50  ε=0.052  avg100=200.0
+[Ep  592]  start= 21.5→end= 22.0 (bucket 21-22)  steps=   50  ε=0.051  avg100=197.3
+[Ep  593]  start= 31.5→end= 31.8 (bucket 31-32)  steps=   34  ε=0.051  avg100=196.5
+[Ep  594]  start= 43.7→end= 44.0 (bucket 43-44)  steps=   27  ε=0.051  avg100=192.2
+[Ep  595]  start= 22.8→end= 30.1 (bucket 22-23)  steps=  730  ε=0.051  avg100=198.8
+[Ep  596]  start= 15.6→end= 16.2 (bucket 15-16)  steps=   60  ε=0.050  avg100=194.2
+[Ep  597]  start= 45.2→end= 45.4 (bucket 45-46)  steps=   23  ε=0.050  avg100=193.1
+[Ep  598]  start= 37.9→end= 38.5 (bucket 37-38)  steps=   54  ε=0.050  avg100=187.6
+[Ep  599]  start= 20.3→end= 23.8 (bucket 20-21)  steps=  349  ε=0.050  avg100=189.5
+[Ep  600]  start= 28.2→end= 30.9 (bucket 28-29)  steps=  270  ε=0.049  avg100=189.8
+[Agent] Saved to checkpoints/exp_gamma95/dino_vision_ep600.pth
+
+── Curriculum scores ──
+  [15-16]: avg=277.3
+  [16-17]: avg=220.4
+  [17-18]: avg=179.8
+  [18-19]: avg=242.0
+  [19-20]: avg=133.3
+  [20-21]: avg=234.3
+  [21-22]: avg=156.2
+  [22-23]: avg=390.5
+  [23-24]: avg=237.6
+  [24-25]: avg=237.8
+  [25-26]: avg=251.2
+  [26-27]: avg=247.5
+  [27-28]: avg=245.4
+  [28-29]: avg=279.1
+  [29-30]: avg=173.4
+  [30-31]: avg=182.7
+  [31-32]: avg=94.5
+  [32-33]: avg=247.2
+  [33-34]: avg=267.2
+  [34-35]: avg=175.8
+  [35-36]: avg=169.4
+  [36-37]: avg=184.1
+  [37-38]: avg=163.5
+  [38-39]: avg=155.9
+  [39-40]: avg=147.5
+  [40-41]: avg=141.5
+  [41-42]: avg=131.3
+  [42-43]: avg=181.8
+  [43-44]: avg=173.5
+  [44-45]: avg=110.1
+  [45-46]: avg=161.2
+  [46-47]: avg=157.3
+  [47-48]: avg=129.9
+  [48-49]: avg=385.5
+  [49-50]: avg=121.8
+[Eval ep 600] median=164 mean=295 min=85 max=879  (best median 471)
+[Ep  601]  start= 41.3→end= 43.1 (bucket 41-42)  steps=  181  ε=0.049  avg100=184.1
+[Ep  602]  start= 32.3→end= 34.7 (bucket 32-33)  steps=  232  ε=0.049  avg100=185.0
+[Ep  603]  start= 21.9→end= 25.0 (bucket 21-22)  steps=  309  ε=0.049  avg100=186.1
+[Ep  604]  start= 46.7→end= 47.0 (bucket 46-47)  steps=   35  ε=0.048  avg100=185.3
+[Ep  605]  start= 48.0→end= 49.0 (bucket 47-48)  steps=   98  ε=0.048  avg100=183.7
+[Ep  606]  start= 29.3→end= 34.3 (bucket 29-30)  steps=  499  ε=0.048  avg100=188.1
+[Ep  607]  start= 18.8→end= 19.8 (bucket 18-19)  steps=  100  ε=0.048  avg100=188.7
+[Ep  608]  start= 26.7→end= 27.3 (bucket 26-27)  steps=   62  ε=0.047  avg100=187.9
+[Ep  609]  start= 45.6→end= 45.9 (bucket 45-46)  steps=   26  ε=0.047  avg100=187.5
+[Ep  610]  start= 24.3→end= 27.4 (bucket 24-25)  steps=  307  ε=0.047  avg100=189.3
+[Ep  611]  start= 42.6→end= 44.1 (bucket 42-43)  steps=  146  ε=0.047  avg100=187.5
+[Ep  612]  start= 23.5→end= 26.2 (bucket 23-24)  steps=  273  ε=0.047  avg100=189.4
+[Ep  613]  start= 15.3→end= 16.2 (bucket 15-16)  steps=   92  ε=0.046  avg100=189.7
+[Ep  614]  start= 37.4→end= 40.4 (bucket 37-38)  steps=  299  ε=0.046  avg100=192.0
+[Ep  615]  start= 43.0→end= 44.8 (bucket 42-43)  steps=  186  ε=0.046  avg100=190.9
+[Ep  616]  start= 23.3→end= 29.6 (bucket 23-24)  steps=  631  ε=0.046  avg100=196.4
+[Ep  617]  start= 19.4→end= 20.3 (bucket 19-20)  steps=   92  ε=0.045  avg100=197.0
+[Ep  618]  start= 17.3→end= 21.0 (bucket 17-18)  steps=  366  ε=0.045  avg100=198.6
+[Ep  619]  start= 16.9→end= 18.2 (bucket 16-17)  steps=  136  ε=0.045  avg100=198.4
+[Ep  620]  start= 31.5→end= 33.7 (bucket 31-32)  steps=  213  ε=0.045  avg100=199.9
+[Ep  621]  start= 28.6→end= 29.2 (bucket 28-29)  steps=   68  ε=0.044  avg100=197.9
+[Ep  622]  start= 49.6→end= 50.0 (bucket 49-50)  steps=  117  ε=0.044  avg100=198.2
+[Ep  623]  start= 26.0→end= 27.8 (bucket 25-26)  steps=  180  ε=0.044  avg100=199.5
+[Ep  624]  start= 47.5→end= 47.8 (bucket 47-48)  steps=   31  ε=0.044  avg100=198.4
+[Ep  625]  start= 17.1→end= 20.2 (bucket 17-18)  steps=  306  ε=0.044  avg100=201.0
+[Ep  626]  start= 17.8→end= 21.0 (bucket 17-18)  steps=  319  ε=0.043  avg100=198.8
+[Ep  627]  start= 23.1→end= 25.5 (bucket 23-24)  steps=  241  ε=0.043  avg100=199.5
+[Ep  628]  start= 39.7→end= 40.7 (bucket 39-40)  steps=  103  ε=0.043  avg100=195.0
+[Ep  629]  start= 24.5→end= 25.3 (bucket 24-25)  steps=   77  ε=0.043  avg100=192.6
+[Ep  630]  start= 19.1→end= 19.8 (bucket 19-20)  steps=   72  ε=0.043  avg100=192.1
+[Ep  631]  start= 38.4→end= 39.2 (bucket 38-39)  steps=   77  ε=0.042  avg100=189.4
+[Ep  632]  start= 19.1→end= 20.1 (bucket 19-20)  steps=   96  ε=0.042  avg100=186.7
+[Ep  633]  start= 30.7→end= 33.3 (bucket 30-31)  steps=  257  ε=0.042  avg100=187.8
+[Ep  634]  start= 24.1→end= 24.8 (bucket 24-25)  steps=   70  ε=0.042  avg100=184.5
+[Ep  635]  start= 39.8→end= 41.5 (bucket 39-40)  steps=  164  ε=0.041  avg100=185.6
+[Ep  636]  start= 41.7→end= 42.0 (bucket 41-42)  steps=   32  ε=0.041  avg100=183.8
+[Ep  637]  start= 29.6→end= 32.9 (bucket 29-30)  steps=  327  ε=0.041  avg100=183.5
+[Ep  638]  start= 45.4→end= 47.4 (bucket 45-46)  steps=  208  ε=0.041  avg100=183.9
+[Ep  639]  start= 24.0→end= 24.8 (bucket 24-25)  steps=   79  ε=0.041  avg100=183.5
+[Ep  640]  start= 43.2→end= 43.9 (bucket 43-44)  steps=   63  ε=0.040  avg100=183.9
+[Ep  641]  start= 18.8→end= 20.1 (bucket 18-19)  steps=  137  ε=0.040  avg100=184.7
+[Ep  642]  start= 46.1→end= 46.9 (bucket 46-47)  steps=   82  ε=0.040  avg100=184.5
+[Ep  643]  start= 23.4→end= 26.3 (bucket 23-24)  steps=  287  ε=0.040  avg100=186.1
+[Ep  644]  start= 22.8→end= 23.2 (bucket 22-23)  steps=   46  ε=0.040  avg100=183.1
+[Ep  645]  start= 29.1→end= 32.5 (bucket 29-30)  steps=  336  ε=0.039  avg100=183.9
+[Ep  646]  start= 16.6→end= 19.5 (bucket 16-17)  steps=  292  ε=0.039  avg100=184.9
+[Ep  647]  start= 33.3→end= 36.9 (bucket 33-34)  steps=  357  ε=0.039  avg100=186.5
+[Ep  648]  start= 16.2→end= 18.4 (bucket 16-17)  steps=  228  ε=0.039  avg100=187.2
+[Ep  649]  start= 31.8→end= 33.0 (bucket 31-32)  steps=  117  ε=0.039  avg100=186.9
+[Ep  650]  start= 27.2→end= 29.3 (bucket 27-28)  steps=  210  ε=0.038  avg100=188.4
+[Ep  651]  start= 46.7→end= 50.0 (bucket 46-47)  steps=  575  ε=0.038  avg100=191.5
+[Ep  652]  start= 39.8→end= 41.0 (bucket 39-40)  steps=  118  ε=0.038  avg100=192.1
+[Ep  653]  start= 49.1→end= 50.0 (bucket 49-50)  steps=  594  ε=0.038  avg100=197.1
+[Ep  654]  start= 39.7→end= 41.2 (bucket 39-40)  steps=  145  ε=0.038  avg100=194.8
+[Ep  655]  start= 39.7→end= 43.0 (bucket 39-40)  steps=  330  ε=0.038  avg100=197.4
+[Ep  656]  start= 40.2→end= 40.7 (bucket 40-41)  steps=   50  ε=0.037  avg100=195.6
+[Ep  657]  start= 33.6→end= 34.5 (bucket 33-34)  steps=   94  ε=0.037  avg100=195.4
+[Ep  658]  start= 49.5→end= 50.0 (bucket 49-50)  steps=  199  ε=0.037  avg100=196.3
+[Ep  659]  start= 40.1→end= 43.4 (bucket 40-41)  steps=  332  ε=0.037  avg100=198.1
+[Ep  660]  start= 43.5→end= 47.5 (bucket 43-44)  steps=  404  ε=0.037  avg100=201.0
+[Ep  661]  start= 47.1→end= 47.7 (bucket 47-48)  steps=   64  ε=0.036  avg100=201.1
+[Ep  662]  start= 45.2→end= 45.6 (bucket 45-46)  steps=   33  ε=0.036  avg100=200.3
+[Ep  663]  start= 27.0→end= 27.4 (bucket 27-28)  steps=   36  ε=0.036  avg100=199.8
+[Ep  664]  start= 32.3→end= 34.5 (bucket 32-33)  steps=  228  ε=0.036  avg100=199.4
+[Ep  665]  start= 26.8→end= 28.4 (bucket 26-27)  steps=  163  ε=0.036  avg100=200.7
+[Ep  666]  start= 15.6→end= 17.5 (bucket 15-16)  steps=  198  ε=0.035  avg100=202.3
+[Ep  667]  start= 41.5→end= 44.6 (bucket 41-42)  steps=  308  ε=0.035  avg100=201.2
+[Ep  668]  start= 15.2→end= 17.0 (bucket 15-16)  steps=  179  ε=0.035  avg100=201.6
+[Ep  669]  start= 48.2→end= 50.0 (bucket 48-49)  steps=  205  ε=0.035  avg100=200.8
+[Ep  670]  start= 31.2→end= 34.1 (bucket 31-32)  steps=  293  ε=0.035  avg100=203.2
+[Ep  671]  start= 40.3→end= 41.2 (bucket 40-41)  steps=   86  ε=0.035  avg100=200.7
+[Ep  672]  start= 27.2→end= 31.3 (bucket 27-28)  steps=  409  ε=0.034  avg100=201.8
+[Ep  673]  start= 45.1→end= 46.1 (bucket 45-46)  steps=   96  ε=0.034  avg100=202.4
+[Ep  674]  start= 39.5→end= 42.8 (bucket 39-40)  steps=  326  ε=0.034  avg100=205.3
+[Ep  675]  start= 33.3→end= 39.9 (bucket 33-34)  steps=  656  ε=0.034  avg100=211.3
+[Ep  676]  start= 21.8→end= 22.3 (bucket 21-22)  steps=   49  ε=0.034  avg100=209.9
+[Ep  677]  start= 46.2→end= 50.0 (bucket 46-47)  steps=  513  ε=0.034  avg100=211.7
+[Ep  678]  start= 45.0→end= 45.5 (bucket 44-45)  steps=   55  ε=0.033  avg100=207.8
+[Ep  679]  start= 47.7→end= 50.0 (bucket 47-48)  steps=  360  ε=0.033  avg100=205.7
+[Ep  680]  start= 28.1→end= 29.3 (bucket 28-29)  steps=  115  ε=0.033  avg100=206.3
+[Ep  681]  start= 26.8→end= 27.4 (bucket 26-27)  steps=   56  ε=0.033  avg100=203.2
+[Ep  682]  start= 38.0→end= 38.6 (bucket 37-38)  steps=   64  ε=0.033  avg100=202.3
+[Ep  683]  start= 31.2→end= 32.2 (bucket 31-32)  steps=  106  ε=0.033  avg100=198.3
+[Ep  684]  start= 19.2→end= 21.6 (bucket 19-20)  steps=  236  ε=0.032  avg100=191.7
+[Ep  685]  start= 37.1→end= 37.8 (bucket 37-38)  steps=   61  ε=0.032  avg100=192.0
+[Ep  686]  start= 45.9→end= 49.0 (bucket 45-46)  steps=  306  ε=0.032  avg100=194.2
+[Ep  687]  start= 24.4→end= 25.1 (bucket 24-25)  steps=   72  ε=0.032  avg100=193.0
+[Ep  688]  start= 30.7→end= 31.1 (bucket 30-31)  steps=   45  ε=0.032  avg100=192.2
+[Ep  689]  start= 42.3→end= 45.4 (bucket 42-43)  steps=  306  ε=0.032  avg100=194.1
+[Ep  690]  start= 38.7→end= 40.7 (bucket 38-39)  steps=  200  ε=0.031  avg100=195.7
+[Ep  691]  start= 24.7→end= 25.6 (bucket 24-25)  steps=   85  ε=0.031  avg100=196.1
+[Ep  692]  start= 24.6→end= 25.7 (bucket 24-25)  steps=  112  ε=0.031  avg100=196.7
+[Ep  693]  start= 21.2→end= 21.8 (bucket 21-22)  steps=   62  ε=0.031  avg100=197.0
+[Ep  694]  start= 44.3→end= 50.0 (bucket 44-45)  steps= 1070  ε=0.031  avg100=207.4
+[Ep  695]  start= 45.3→end= 46.6 (bucket 45-46)  steps=  137  ε=0.031  avg100=201.5
+[Ep  696]  start= 22.8→end= 27.9 (bucket 22-23)  steps=  512  ε=0.031  avg100=206.0
+[Ep  697]  start= 40.3→end= 40.8 (bucket 40-41)  steps=   48  ε=0.030  avg100=206.3
+[Ep  698]  start= 25.8→end= 28.2 (bucket 25-26)  steps=  242  ε=0.030  avg100=208.1
+[Ep  699]  start= 20.3→end= 22.9 (bucket 20-21)  steps=  251  ε=0.030  avg100=207.2
+[Ep  700]  start= 35.5→end= 36.5 (bucket 35-36)  steps=   98  ε=0.030  avg100=205.4
+[Eval ep 700] median=489 mean=475 min=81 max=871  (best median 471)
+[Agent] Saved to checkpoints/exp_gamma95/best_vision.pth
+[Ep  701]  start= 28.2→end= 28.6 (bucket 28-29)  steps=   38  ε=0.030  avg100=204.0
+[Ep  702]  start= 37.9→end= 39.7 (bucket 37-38)  steps=  178  ε=0.030  avg100=203.5
+[Ep  703]  start= 39.2→end= 41.6 (bucket 39-40)  steps=  236  ε=0.029  avg100=202.7
+[Ep  704]  start= 47.0→end= 50.0 (bucket 47-48)  steps=  653  ε=0.029  avg100=208.9
+[Ep  705]  start= 24.1→end= 33.5 (bucket 24-25)  steps=  936  ε=0.029  avg100=217.3
+[Ep  706]  start= 40.4→end= 41.5 (bucket 40-41)  steps=  110  ε=0.029  avg100=213.4
+[Ep  707]  start= 20.1→end= 21.4 (bucket 20-21)  steps=  137  ε=0.029  avg100=213.8
+[Ep  708]  start= 20.4→end= 22.0 (bucket 20-21)  steps=  165  ε=0.029  avg100=214.8
+[Ep  709]  start= 32.4→end= 33.6 (bucket 32-33)  steps=  116  ε=0.029  avg100=215.7
+[Ep  710]  start= 21.5→end= 28.5 (bucket 21-22)  steps=  697  ε=0.028  avg100=219.6
+[Ep  711]  start= 39.0→end= 40.9 (bucket 39-40)  steps=  189  ε=0.028  avg100=220.0
+[Ep  712]  start= 21.7→end= 25.9 (bucket 21-22)  steps=  428  ε=0.028  avg100=221.6
+[Ep  713]  start= 49.7→end= 50.0 (bucket 49-50)  steps=  239  ε=0.028  avg100=223.1
+[Ep  714]  start= 46.2→end= 48.1 (bucket 46-47)  steps=  190  ε=0.028  avg100=222.0
+[Ep  715]  start= 31.1→end= 32.8 (bucket 31-32)  steps=  173  ε=0.028  avg100=221.8
+[Ep  716]  start= 23.4→end= 26.3 (bucket 23-24)  steps=  298  ε=0.028  avg100=218.5
+[Ep  717]  start= 34.9→end= 35.7 (bucket 34-35)  steps=   77  ε=0.027  avg100=218.4
+[Ep  718]  start= 31.4→end= 37.2 (bucket 31-32)  steps=  579  ε=0.027  avg100=220.5
+[Ep  719]  start= 31.0→end= 32.9 (bucket 30-31)  steps=  189  ε=0.027  avg100=221.0
+[Ep  720]  start= 45.8→end= 50.0 (bucket 45-46)  steps=  427  ε=0.027  avg100=223.2
+[Ep  721]  start= 49.3→end= 50.0 (bucket 49-50)  steps=  290  ε=0.027  avg100=225.4
+[Ep  722]  start= 20.3→end= 24.5 (bucket 20-21)  steps=  413  ε=0.027  avg100=228.3
+[Ep  723]  start= 15.9→end= 19.0 (bucket 15-16)  steps=  310  ε=0.027  avg100=229.6
+[Ep  724]  start= 34.7→end= 40.9 (bucket 34-35)  steps=  619  ε=0.027  avg100=235.5
+[Ep  725]  start= 43.4→end= 46.0 (bucket 43-44)  steps=  260  ε=0.026  avg100=235.1
+[Ep  726]  start= 19.2→end= 19.7 (bucket 19-20)  steps=   55  ε=0.026  avg100=232.4
+[Ep  727]  start= 19.0→end= 19.8 (bucket 18-19)  steps=   86  ε=0.026  avg100=230.9
+[Ep  728]  start= 39.2→end= 41.3 (bucket 39-40)  steps=  218  ε=0.026  avg100=232.0
+[Ep  729]  start= 19.6→end= 24.3 (bucket 19-20)  steps=  466  ε=0.026  avg100=235.9
+[Ep  730]  start= 40.9→end= 45.7 (bucket 40-41)  steps=  477  ε=0.026  avg100=240.0
+[Ep  731]  start= 38.1→end= 46.2 (bucket 38-39)  steps=  811  ε=0.026  avg100=247.3
+[Ep  732]  start= 21.8→end= 22.6 (bucket 21-22)  steps=   85  ε=0.025  avg100=247.2
+[Ep  733]  start= 43.8→end= 44.3 (bucket 43-44)  steps=   43  ε=0.025  avg100=245.1
+[Ep  734]  start= 30.7→end= 31.7 (bucket 30-31)  steps=   95  ε=0.025  avg100=245.3
+[Ep  735]  start= 44.7→end= 50.0 (bucket 44-45)  steps= 1168  ε=0.025  avg100=255.3
+[Ep  736]  start= 16.1→end= 17.0 (bucket 16-17)  steps=   86  ε=0.025  avg100=255.9
+[Ep  737]  start= 42.2→end= 46.2 (bucket 42-43)  steps=  403  ε=0.025  avg100=256.6
+[Ep  738]  start= 43.8→end= 50.0 (bucket 43-44)  steps=  681  ε=0.025  avg100=261.4
+[Ep  739]  start= 44.6→end= 49.6 (bucket 44-45)  steps=  501  ε=0.025  avg100=265.6
+[Ep  740]  start= 15.9→end= 20.6 (bucket 15-16)  steps=  466  ε=0.024  avg100=269.6
+[Ep  741]  start= 45.9→end= 46.8 (bucket 45-46)  steps=   90  ε=0.024  avg100=269.1
+[Ep  742]  start= 30.4→end= 30.8 (bucket 30-31)  steps=   38  ε=0.024  avg100=268.7
+[Ep  743]  start= 18.8→end= 26.7 (bucket 18-19)  steps=  789  ε=0.024  avg100=273.7
+[Ep  744]  start= 28.0→end= 28.4 (bucket 28-29)  steps=   43  ε=0.024  avg100=273.7
+[Ep  745]  start= 30.6→end= 50.0 (bucket 30-31)  steps= 3000  ε=0.024  avg100=300.3
+[Ep  746]  start= 45.2→end= 50.0 (bucket 45-46)  steps=  828  ε=0.024  avg100=305.7
+[Ep  747]  start= 45.0→end= 47.4 (bucket 45-46)  steps=  231  ε=0.024  avg100=304.4
+[Ep  748]  start= 35.7→end= 36.1 (bucket 35-36)  steps=   35  ε=0.024  avg100=302.5
+[Ep  749]  start= 17.3→end= 18.4 (bucket 17-18)  steps=  111  ε=0.023  avg100=302.4
+[Ep  750]  start= 35.2→end= 42.8 (bucket 35-36)  steps=  753  ε=0.023  avg100=307.9
+[Ep  751]  start= 17.9→end= 18.9 (bucket 17-18)  steps=   98  ε=0.023  avg100=303.1
+[Ep  752]  start= 28.5→end= 28.9 (bucket 28-29)  steps=   39  ε=0.023  avg100=302.3
+[Ep  753]  start= 26.4→end= 28.5 (bucket 26-27)  steps=  203  ε=0.023  avg100=298.4
+[Ep  754]  start= 17.6→end= 18.4 (bucket 17-18)  steps=   86  ε=0.023  avg100=297.8
+[Ep  755]  start= 46.4→end= 46.6 (bucket 46-47)  steps=   23  ε=0.023  avg100=294.8
+[Ep  756]  start= 36.7→end= 38.6 (bucket 36-37)  steps=  189  ε=0.023  avg100=296.1
+[Ep  757]  start= 15.5→end= 16.9 (bucket 15-16)  steps=  140  ε=0.022  avg100=296.6
+[Ep  758]  start= 26.4→end= 28.3 (bucket 26-27)  steps=  190  ε=0.022  avg100=296.5
+[Ep  759]  start= 29.4→end= 35.3 (bucket 29-30)  steps=  583  ε=0.022  avg100=299.0
+[Ep  760]  start= 41.9→end= 43.2 (bucket 41-42)  steps=  123  ε=0.022  avg100=296.2
+[Ep  761]  start= 22.2→end= 23.5 (bucket 22-23)  steps=  132  ε=0.022  avg100=296.9
+[Ep  762]  start= 28.3→end= 33.8 (bucket 28-29)  steps=  555  ε=0.022  avg100=302.1
+[Ep  763]  start= 35.0→end= 35.5 (bucket 35-36)  steps=   51  ε=0.022  avg100=302.3
+[Ep  764]  start= 32.9→end= 34.8 (bucket 32-33)  steps=  183  ε=0.022  avg100=301.8
+[Ep  765]  start= 19.6→end= 20.9 (bucket 19-20)  steps=  136  ε=0.022  avg100=301.5
+[Ep  766]  start= 17.4→end= 19.7 (bucket 17-18)  steps=  230  ε=0.022  avg100=301.9
+[Ep  767]  start= 18.3→end= 21.5 (bucket 18-19)  steps=  317  ε=0.021  avg100=301.9
+[Ep  768]  start= 42.5→end= 47.5 (bucket 42-43)  steps=  497  ε=0.021  avg100=305.1
+[Ep  769]  start= 48.1→end= 50.0 (bucket 48-49)  steps= 2439  ε=0.021  avg100=327.5
+[Ep  770]  start= 45.4→end= 50.0 (bucket 45-46)  steps=  735  ε=0.021  avg100=331.9
+[Ep  771]  start= 48.8→end= 49.7 (bucket 48-49)  steps=   96  ε=0.021  avg100=332.0
+[Ep  772]  start= 19.2→end= 26.0 (bucket 19-20)  steps=  689  ε=0.021  avg100=334.8
+[Ep  773]  start= 22.5→end= 29.2 (bucket 22-23)  steps=  664  ε=0.021  avg100=340.5
+[Ep  774]  start= 16.7→end= 17.5 (bucket 16-17)  steps=   81  ε=0.021  avg100=338.0
+[Ep  775]  start= 33.4→end= 34.1 (bucket 33-34)  steps=   66  ε=0.021  avg100=332.1
+[Ep  776]  start= 46.5→end= 50.0 (bucket 46-47)  steps= 1520  ε=0.020  avg100=346.8
+[Ep  777]  start= 27.5→end= 29.2 (bucket 27-28)  steps=  170  ε=0.020  avg100=343.4
+[Ep  778]  start= 29.6→end= 30.1 (bucket 29-30)  steps=   45  ε=0.020  avg100=343.3
+[Ep  779]  start= 33.5→end= 36.2 (bucket 33-34)  steps=  272  ε=0.020  avg100=342.4
+[Ep  780]  start= 49.6→end= 50.0 (bucket 49-50)  steps=  968  ε=0.020  avg100=350.9
+[Ep  781]  start= 19.6→end= 20.2 (bucket 19-20)  steps=   61  ε=0.020  avg100=351.0
+[Ep  782]  start= 41.3→end= 50.0 (bucket 41-42)  steps= 1248  ε=0.020  avg100=362.8
+[Ep  783]  start= 41.4→end= 47.3 (bucket 41-42)  steps=  593  ε=0.020  avg100=367.7
+[Ep  784]  start= 17.0→end= 18.2 (bucket 17-18)  steps=  123  ε=0.020  avg100=366.6
+[Ep  785]  start= 24.6→end= 28.8 (bucket 24-25)  steps=  427  ε=0.020  avg100=370.2
+[Ep  786]  start= 42.2→end= 44.3 (bucket 42-43)  steps=  215  ε=0.020  avg100=369.3
+[Ep  787]  start= 46.0→end= 50.0 (bucket 46-47)  steps=  911  ε=0.020  avg100=377.7
+[Ep  788]  start= 42.0→end= 48.3 (bucket 42-43)  steps=  630  ε=0.020  avg100=383.6
+[Ep  789]  start= 47.4→end= 50.0 (bucket 47-48)  steps=  508  ε=0.020  avg100=385.6
+[Ep  790]  start= 40.7→end= 48.6 (bucket 40-41)  steps=  788  ε=0.020  avg100=391.5
+[Ep  791]  start= 25.0→end= 25.8 (bucket 24-25)  steps=   76  ε=0.020  avg100=391.4
+[Ep  792]  start= 45.0→end= 50.0 (bucket 44-45)  steps=  546  ε=0.020  avg100=395.7
+[Ep  793]  start= 46.3→end= 48.0 (bucket 46-47)  steps=  172  ε=0.020  avg100=396.8
+[Ep  794]  start= 28.6→end= 32.0 (bucket 28-29)  steps=  340  ε=0.020  avg100=389.5
+[Ep  795]  start= 30.6→end= 31.5 (bucket 30-31)  steps=   94  ε=0.020  avg100=389.1
+[Ep  796]  start= 28.5→end= 44.1 (bucket 28-29)  steps= 1565  ε=0.020  avg100=399.6
+[Ep  797]  start= 39.2→end= 42.7 (bucket 39-40)  steps=  343  ε=0.020  avg100=402.6
+[Ep  798]  start= 39.9→end= 40.8 (bucket 39-40)  steps=   98  ε=0.020  avg100=401.1
+[Ep  799]  start= 35.7→end= 38.1 (bucket 35-36)  steps=  238  ε=0.020  avg100=401.0
+[Ep  800]  start= 46.9→end= 50.0 (bucket 46-47)  steps= 1153  ε=0.020  avg100=411.6
+[Agent] Saved to checkpoints/exp_gamma95/dino_vision_ep800.pth
+
+── Curriculum scores ──
+  [15-16]: avg=255.5
+  [16-17]: avg=172.4
+  [17-18]: avg=174.0
+  [18-19]: avg=302.2
+  [19-20]: avg=236.6
+  [20-21]: avg=248.2
+  [21-22]: avg=246.3
+  [22-23]: avg=384.1
+  [23-24]: avg=301.2
+  [24-25]: avg=269.9
+  [25-26]: avg=238.0
+  [26-27]: avg=180.5
+  [27-28]: avg=226.1
+  [28-29]: avg=504.2
+  [29-30]: avg=276.5
+  [30-31]: avg=583.6
+  [31-32]: avg=235.4
+  [32-33]: avg=209.4
+  [33-34]: avg=275.4
+  [34-35]: avg=248.6
+  [35-36]: avg=219.3
+  [36-37]: avg=185.1
+  [37-38]: avg=151.1
+  [38-39]: avg=283.9
+  [39-40]: avg=209.1
+  [40-41]: avg=314.0
+  [41-42]: avg=414.5
+  [42-43]: avg=348.3
+  [43-44]: avg=279.7
+  [44-45]: avg=489.0
+  [45-46]: avg=384.3
+  [46-47]: avg=616.3
+  [47-48]: avg=301.7
+  [48-49]: avg=633.1
+  [49-50]: avg=379.2
+[Eval ep 800] median=93 mean=130 min=70 max=442  (best median 489)
+[Ep  801]  start= 21.1→end= 21.7 (bucket 21-22)  steps=   63  ε=0.020  avg100=411.8
+[Ep  802]  start= 28.1→end= 30.9 (bucket 28-29)  steps=  283  ε=0.020  avg100=412.9
+[Ep  803]  start= 28.8→end= 32.8 (bucket 28-29)  steps=  397  ε=0.020  avg100=414.5
+[Ep  804]  start= 36.3→end= 37.2 (bucket 36-37)  steps=   92  ε=0.020  avg100=408.9
+[Ep  805]  start= 31.3→end= 36.1 (bucket 31-32)  steps=  489  ε=0.020  avg100=404.4
+[Ep  806]  start= 47.0→end= 48.4 (bucket 47-48)  steps=  135  ε=0.020  avg100=404.6
+[Ep  807]  start= 33.2→end= 34.6 (bucket 33-34)  steps=  142  ε=0.020  avg100=404.7
+[Ep  808]  start= 37.7→end= 44.3 (bucket 37-38)  steps=  667  ε=0.020  avg100=409.7
+[Ep  809]  start= 16.8→end= 19.2 (bucket 16-17)  steps=  237  ε=0.020  avg100=410.9
+[Ep  810]  start= 41.8→end= 50.0 (bucket 41-42)  steps= 1670  ε=0.020  avg100=420.6
+[Ep  811]  start= 20.6→end= 21.1 (bucket 20-21)  steps=   46  ε=0.020  avg100=419.2
+[Ep  812]  start= 45.9→end= 50.0 (bucket 45-46)  steps=  746  ε=0.020  avg100=422.4
+[Ep  813]  start= 28.1→end= 28.9 (bucket 28-29)  steps=   74  ε=0.020  avg100=420.7
+[Ep  814]  start= 45.9→end= 50.0 (bucket 45-46)  steps=  940  ε=0.020  avg100=428.2
+[Ep  815]  start= 31.7→end= 35.1 (bucket 31-32)  steps=  342  ε=0.020  avg100=429.9
+[Ep  816]  start= 37.9→end= 40.8 (bucket 37-38)  steps=  288  ε=0.020  avg100=429.8
+[Ep  817]  start= 22.0→end= 25.0 (bucket 21-22)  steps=  300  ε=0.020  avg100=432.1
+[Ep  818]  start= 21.8→end= 23.6 (bucket 21-22)  steps=  177  ε=0.020  avg100=428.0
+[Ep  819]  start= 38.9→end= 40.0 (bucket 38-39)  steps=  108  ε=0.020  avg100=427.2
+[Ep  820]  start= 39.5→end= 41.1 (bucket 39-40)  steps=  164  ε=0.020  avg100=424.6
+[Ep  821]  start= 20.4→end= 22.4 (bucket 20-21)  steps=  201  ε=0.020  avg100=423.7
+[Ep  822]  start= 38.3→end= 40.8 (bucket 38-39)  steps=  251  ε=0.020  avg100=422.1
+[Ep  823]  start= 47.0→end= 50.0 (bucket 47-48)  steps= 2560  ε=0.020  avg100=444.6
+[Ep  824]  start= 18.4→end= 19.0 (bucket 18-19)  steps=   69  ε=0.020  avg100=439.1
+[Ep  825]  start= 42.8→end= 46.6 (bucket 42-43)  steps=  383  ε=0.020  avg100=440.3
+[Ep  826]  start= 26.4→end= 32.9 (bucket 26-27)  steps=  646  ε=0.020  avg100=446.2
+[Ep  827]  start= 43.4→end= 45.5 (bucket 43-44)  steps=  202  ε=0.020  avg100=447.4
+[Ep  828]  start= 24.3→end= 25.9 (bucket 24-25)  steps=  160  ε=0.020  avg100=446.8
+[Ep  829]  start= 19.7→end= 21.9 (bucket 19-20)  steps=  221  ε=0.020  avg100=444.4
+[Ep  830]  start= 15.0→end= 16.1 (bucket 15-16)  steps=  112  ε=0.020  avg100=440.7
+[Ep  831]  start= 16.9→end= 18.7 (bucket 16-17)  steps=  180  ε=0.020  avg100=434.4
+[Ep  832]  start= 46.5→end= 50.0 (bucket 46-47)  steps=  909  ε=0.020  avg100=442.6
+[Ep  833]  start= 19.6→end= 21.5 (bucket 19-20)  steps=  192  ε=0.020  avg100=444.1
+[Ep  834]  start= 34.6→end= 44.6 (bucket 34-35)  steps=  995  ε=0.020  avg100=453.1
+[Ep  835]  start= 39.5→end= 46.3 (bucket 39-40)  steps=  682  ε=0.020  avg100=448.3
+[Ep  836]  start= 45.4→end= 50.0 (bucket 45-46)  steps= 1326  ε=0.020  avg100=460.7
+[Ep  837]  start= 15.6→end= 16.6 (bucket 15-16)  steps=  103  ε=0.020  avg100=457.7
+[Ep  838]  start= 48.0→end= 50.0 (bucket 48-49)  steps=  500  ε=0.020  avg100=455.9
+[Ep  839]  start= 22.4→end= 25.1 (bucket 22-23)  steps=  264  ε=0.020  avg100=453.5
+[Ep  840]  start= 25.7→end= 29.8 (bucket 25-26)  steps=  412  ε=0.020  avg100=452.9
+[Ep  841]  start= 22.5→end= 23.6 (bucket 22-23)  steps=  104  ε=0.020  avg100=453.1
+[Ep  842]  start= 39.3→end= 50.0 (bucket 39-40)  steps= 1621  ε=0.020  avg100=468.9
+[Ep  843]  start= 33.0→end= 45.6 (bucket 32-33)  steps= 1267  ε=0.020  avg100=473.7
+[Ep  844]  start= 36.4→end= 36.8 (bucket 36-37)  steps=   34  ε=0.020  avg100=473.6
+[Ep  845]  start= 49.0→end= 50.0 (bucket 48-49)  steps=  715  ε=0.020  avg100=450.8
+[Ep  846]  start= 25.0→end= 26.0 (bucket 24-25)  steps=  102  ε=0.020  avg100=443.5
+[Ep  847]  start= 17.0→end= 19.0 (bucket 16-17)  steps=  202  ε=0.020  avg100=443.2
+[Ep  848]  start= 17.9→end= 24.6 (bucket 17-18)  steps=  678  ε=0.020  avg100=449.6
+[Ep  849]  start= 22.0→end= 22.6 (bucket 21-22)  steps=   61  ε=0.020  avg100=449.1
+[Ep  850]  start= 35.9→end= 37.3 (bucket 35-36)  steps=  144  ε=0.020  avg100=443.1
+[Ep  851]  start= 19.7→end= 20.2 (bucket 19-20)  steps=   53  ε=0.020  avg100=442.6
+[Ep  852]  start= 47.9→end= 50.0 (bucket 47-48)  steps=  834  ε=0.020  avg100=450.6
+[Ep  853]  start= 24.4→end= 27.0 (bucket 24-25)  steps=  256  ε=0.020  avg100=451.1
+[Ep  854]  start= 21.9→end= 23.7 (bucket 21-22)  steps=  185  ε=0.020  avg100=452.1
+[Ep  855]  start= 26.0→end= 29.5 (bucket 26-27)  steps=  343  ε=0.020  avg100=455.3
+[Ep  856]  start= 38.0→end= 39.3 (bucket 38-39)  steps=  131  ε=0.020  avg100=454.7
+[Ep  857]  start= 36.5→end= 41.5 (bucket 36-37)  steps=  494  ε=0.020  avg100=458.2
+[Ep  858]  start= 19.0→end= 21.8 (bucket 18-19)  steps=  286  ε=0.020  avg100=459.2
+[Ep  859]  start= 19.8→end= 22.1 (bucket 19-20)  steps=  237  ε=0.020  avg100=455.7
+[Ep  860]  start= 46.8→end= 50.0 (bucket 46-47)  steps=  362  ε=0.020  avg100=458.1
+[Ep  861]  start= 16.4→end= 18.4 (bucket 16-17)  steps=  207  ε=0.020  avg100=458.9
+[Ep  862]  start= 34.6→end= 36.7 (bucket 34-35)  steps=  206  ε=0.020  avg100=455.4
+[Ep  863]  start= 18.1→end= 20.0 (bucket 18-19)  steps=  192  ε=0.020  avg100=456.8
+[Ep  864]  start= 21.7→end= 22.3 (bucket 21-22)  steps=   55  ε=0.020  avg100=455.5
+[Ep  865]  start= 21.0→end= 21.6 (bucket 20-21)  steps=   61  ε=0.020  avg100=454.8
+[Ep  866]  start= 36.4→end= 39.4 (bucket 36-37)  steps=  296  ε=0.020  avg100=455.4
+[Ep  867]  start= 27.2→end= 30.6 (bucket 27-28)  steps=  338  ε=0.020  avg100=455.6
+[Ep  868]  start= 23.7→end= 24.3 (bucket 23-24)  steps=   62  ε=0.020  avg100=451.3
+[Ep  869]  start= 15.7→end= 16.5 (bucket 15-16)  steps=   84  ε=0.020  avg100=427.7
+[Ep  870]  start= 27.7→end= 32.8 (bucket 27-28)  steps=  507  ε=0.020  avg100=425.4
+[Ep  871]  start= 35.0→end= 36.2 (bucket 35-36)  steps=  116  ε=0.020  avg100=425.6
+[Ep  872]  start= 49.2→end= 50.0 (bucket 49-50)  steps=  593  ε=0.020  avg100=424.7
+[Ep  873]  start= 21.7→end= 24.8 (bucket 21-22)  steps=  313  ε=0.020  avg100=421.2
+[Ep  874]  start= 16.1→end= 19.4 (bucket 16-17)  steps=  325  ε=0.020  avg100=423.6
+[Ep  875]  start= 34.7→end= 38.2 (bucket 34-35)  steps=  347  ε=0.020  avg100=426.4
+[Ep  876]  start= 49.2→end= 50.0 (bucket 49-50)  steps=  287  ε=0.020  avg100=414.1
+[Ep  877]  start= 21.2→end= 21.9 (bucket 21-22)  steps=   68  ε=0.020  avg100=413.1
+[Ep  878]  start= 35.4→end= 48.5 (bucket 35-36)  steps= 1310  ε=0.020  avg100=425.7
+[Ep  879]  start= 37.2→end= 37.8 (bucket 37-38)  steps=   58  ε=0.020  avg100=423.6
+[Ep  880]  start= 32.4→end= 35.9 (bucket 32-33)  steps=  346  ε=0.020  avg100=417.4
+[Ep  881]  start= 38.0→end= 38.9 (bucket 38-39)  steps=   87  ε=0.020  avg100=417.6
+[Ep  882]  start= 21.0→end= 24.3 (bucket 21-22)  steps=  333  ε=0.020  avg100=408.5
+[Ep  883]  start= 17.4→end= 17.9 (bucket 17-18)  steps=   57  ε=0.020  avg100=403.1
+[Ep  884]  start= 38.3→end= 40.0 (bucket 38-39)  steps=  168  ε=0.020  avg100=403.6
+[Ep  885]  start= 25.5→end= 29.2 (bucket 25-26)  steps=  378  ε=0.020  avg100=403.1
+[Ep  886]  start= 17.7→end= 19.4 (bucket 17-18)  steps=  170  ε=0.020  avg100=402.6
+[Ep  887]  start= 15.6→end= 17.3 (bucket 15-16)  steps=  171  ε=0.020  avg100=395.2
+[Ep  888]  start= 25.3→end= 28.3 (bucket 25-26)  steps=  294  ε=0.020  avg100=391.9
+[Ep  889]  start= 33.3→end= 33.8 (bucket 33-34)  steps=   52  ε=0.020  avg100=387.3
+[Ep  890]  start= 25.6→end= 26.0 (bucket 25-26)  steps=   47  ε=0.020  avg100=379.9
+[Ep  891]  start= 21.5→end= 24.4 (bucket 21-22)  steps=  288  ε=0.020  avg100=382.0
+[Ep  892]  start= 33.2→end= 33.5 (bucket 33-34)  steps=   35  ε=0.020  avg100=376.9
+[Ep  893]  start= 37.5→end= 43.2 (bucket 37-38)  steps=  572  ε=0.020  avg100=380.9
+[Ep  894]  start= 29.8→end= 30.2 (bucket 29-30)  steps=   42  ε=0.020  avg100=377.9
+[Ep  895]  start= 22.1→end= 23.7 (bucket 22-23)  steps=  160  ε=0.020  avg100=378.6
+[Ep  896]  start= 45.9→end= 50.0 (bucket 45-46)  steps=  889  ε=0.020  avg100=371.8
+[Ep  897]  start= 44.4→end= 46.9 (bucket 44-45)  steps=  245  ε=0.020  avg100=370.9
+[Ep  898]  start= 20.6→end= 22.1 (bucket 20-21)  steps=  145  ε=0.020  avg100=371.3
+[Ep  899]  start= 32.6→end= 32.9 (bucket 32-33)  steps=   30  ε=0.020  avg100=369.2
+[Ep  900]  start= 37.0→end= 37.6 (bucket 37-38)  steps=   62  ε=0.020  avg100=358.3
+[Eval ep 900] median=95 mean=125 min=82 max=305  (best median 489)
+[Ep  901]  start= 20.1→end= 22.5 (bucket 20-21)  steps=  248  ε=0.020  avg100=360.2
+[Ep  902]  start= 21.4→end= 23.6 (bucket 21-22)  steps=  219  ε=0.020  avg100=359.5
+[Ep  903]  start= 24.0→end= 26.8 (bucket 23-24)  steps=  280  ε=0.020  avg100=358.4
+[Ep  904]  start= 21.5→end= 24.7 (bucket 21-22)  steps=  326  ε=0.020  avg100=360.7
+[Ep  905]  start= 16.3→end= 17.0 (bucket 16-17)  steps=   66  ε=0.020  avg100=356.5
+[Ep  906]  start= 23.5→end= 27.1 (bucket 23-24)  steps=  354  ε=0.020  avg100=358.7
+[Ep  907]  start= 36.5→end= 36.9 (bucket 36-37)  steps=   36  ε=0.020  avg100=357.6
+[Ep  908]  start= 24.5→end= 27.8 (bucket 24-25)  steps=  329  ε=0.020  avg100=354.2
+[Ep  909]  start= 37.5→end= 38.1 (bucket 37-38)  steps=   60  ε=0.020  avg100=352.5
+[Ep  910]  start= 21.9→end= 23.6 (bucket 21-22)  steps=  177  ε=0.020  avg100=337.5
+[Ep  911]  start= 23.8→end= 27.3 (bucket 23-24)  steps=  353  ε=0.020  avg100=340.6
+[Ep  912]  start= 18.8→end= 20.6 (bucket 18-19)  steps=  182  ε=0.020  avg100=335.0
+[Ep  913]  start= 40.7→end= 42.6 (bucket 40-41)  steps=  190  ε=0.020  avg100=336.1
+[Ep  914]  start= 39.4→end= 40.2 (bucket 39-40)  steps=   75  ε=0.020  avg100=327.5
+[Ep  915]  start= 36.8→end= 40.8 (bucket 36-37)  steps=  397  ε=0.020  avg100=328.0
+[Ep  916]  start= 39.4→end= 40.7 (bucket 39-40)  steps=  132  ε=0.020  avg100=326.5
+[Ep  917]  start= 18.2→end= 20.9 (bucket 18-19)  steps=  269  ε=0.020  avg100=326.1
+[Ep  918]  start= 45.5→end= 46.8 (bucket 45-46)  steps=  131  ε=0.020  avg100=325.7
+[Ep  919]  start= 46.8→end= 50.0 (bucket 46-47)  steps=  315  ε=0.020  avg100=327.8
+[Ep  920]  start= 39.4→end= 40.1 (bucket 39-40)  steps=   77  ε=0.020  avg100=326.9
+[Ep  921]  start= 41.4→end= 47.7 (bucket 41-42)  steps=  628  ε=0.020  avg100=331.2
+[Ep  922]  start= 18.7→end= 21.7 (bucket 18-19)  steps=  301  ε=0.020  avg100=331.7
+[Ep  923]  start= 22.5→end= 26.7 (bucket 22-23)  steps=  412  ε=0.020  avg100=310.2
+[Ep  924]  start= 31.7→end= 32.8 (bucket 31-32)  steps=  108  ε=0.020  avg100=310.6
+[Ep  925]  start= 21.0→end= 22.2 (bucket 21-22)  steps=  116  ε=0.020  avg100=307.9
+[Ep  926]  start= 48.3→end= 49.8 (bucket 48-49)  steps=  151  ε=0.020  avg100=302.9
+[Ep  927]  start= 40.5→end= 46.6 (bucket 40-41)  steps=  602  ε=0.020  avg100=306.9
+[Ep  928]  start= 43.8→end= 44.9 (bucket 43-44)  steps=  106  ε=0.020  avg100=306.4
+[Ep  929]  start= 28.4→end= 29.7 (bucket 28-29)  steps=  127  ε=0.020  avg100=305.5
+[Ep  930]  start= 40.4→end= 40.9 (bucket 40-41)  steps=   51  ε=0.020  avg100=304.9
+[Ep  931]  start= 21.2→end= 21.7 (bucket 21-22)  steps=   56  ε=0.020  avg100=303.6
+[Ep  932]  start= 19.7→end= 20.3 (bucket 19-20)  steps=   64  ε=0.020  avg100=295.2
+[Ep  933]  start= 37.5→end= 37.8 (bucket 37-38)  steps=   34  ε=0.020  avg100=293.6
+[Ep  934]  start= 33.3→end= 33.7 (bucket 33-34)  steps=   36  ε=0.020  avg100=284.0
+[Ep  935]  start= 37.0→end= 38.6 (bucket 37-38)  steps=  159  ε=0.020  avg100=278.8
+[Ep  936]  start= 29.2→end= 30.0 (bucket 29-30)  steps=   81  ε=0.020  avg100=266.3
+[Ep  937]  start= 27.2→end= 32.2 (bucket 27-28)  steps=  499  ε=0.020  avg100=270.3
+[Ep  938]  start= 38.8→end= 39.1 (bucket 38-39)  steps=   27  ε=0.020  avg100=265.6
+[Ep  939]  start= 16.9→end= 17.6 (bucket 16-17)  steps=   71  ε=0.020  avg100=263.6
+[Ep  940]  start= 28.0→end= 29.3 (bucket 27-28)  steps=  136  ε=0.020  avg100=260.9
+[Ep  941]  start= 42.6→end= 44.4 (bucket 42-43)  steps=  182  ε=0.020  avg100=261.6
+[Ep  942]  start= 33.6→end= 36.4 (bucket 33-34)  steps=  280  ε=0.020  avg100=248.2
+[Ep  943]  start= 20.9→end= 27.6 (bucket 20-21)  steps=  665  ε=0.020  avg100=242.2
+[Ep  944]  start= 17.1→end= 18.1 (bucket 17-18)  steps=   98  ε=0.020  avg100=242.8
+[Ep  945]  start= 31.4→end= 32.4 (bucket 31-32)  steps=   99  ε=0.020  avg100=236.7
+[Ep  946]  start= 31.9→end= 33.2 (bucket 31-32)  steps=  132  ε=0.020  avg100=237.0
+[Ep  947]  start= 41.1→end= 42.8 (bucket 41-42)  steps=  170  ε=0.020  avg100=236.7
+[Ep  948]  start= 29.2→end= 30.5 (bucket 29-30)  steps=  136  ε=0.020  avg100=231.2
+[Ep  949]  start= 23.8→end= 27.5 (bucket 23-24)  steps=  366  ε=0.020  avg100=234.3
+[Ep  950]  start= 21.0→end= 24.9 (bucket 21-22)  steps=  386  ε=0.020  avg100=236.7
+[Ep  951]  start= 21.2→end= 22.5 (bucket 21-22)  steps=  124  ε=0.020  avg100=237.4
+[Ep  952]  start= 31.0→end= 31.5 (bucket 30-31)  steps=   51  ε=0.020  avg100=229.6
+[Ep  953]  start= 37.5→end= 39.2 (bucket 37-38)  steps=  167  ε=0.020  avg100=228.7
+[Ep  954]  start= 40.0→end= 40.6 (bucket 40-41)  steps=   54  ε=0.020  avg100=227.4
+[Ep  955]  start= 19.8→end= 20.6 (bucket 19-20)  steps=   80  ε=0.020  avg100=224.8
+[Ep  956]  start= 25.8→end= 27.4 (bucket 25-26)  steps=  154  ε=0.020  avg100=225.0
+[Ep  957]  start= 36.7→end= 37.7 (bucket 36-37)  steps=  104  ε=0.020  avg100=221.1
+[Ep  958]  start= 43.4→end= 44.0 (bucket 43-44)  steps=   54  ε=0.020  avg100=218.8
+[Ep  959]  start= 27.3→end= 28.4 (bucket 27-28)  steps=  113  ε=0.020  avg100=217.5
+[Ep  960]  start= 20.2→end= 22.3 (bucket 20-21)  steps=  203  ε=0.020  avg100=215.9
+[Ep  961]  start= 40.6→end= 40.9 (bucket 40-41)  steps=   35  ε=0.020  avg100=214.2
+[Ep  962]  start= 20.5→end= 21.7 (bucket 20-21)  steps=  117  ε=0.020  avg100=213.3
+[Ep  963]  start= 18.8→end= 19.5 (bucket 18-19)  steps=   69  ε=0.020  avg100=212.1
+[Ep  964]  start= 24.0→end= 26.2 (bucket 23-24)  steps=  223  ε=0.020  avg100=213.8
+[Ep  965]  start= 41.0→end= 42.3 (bucket 40-41)  steps=  132  ε=0.020  avg100=214.5
+[Ep  966]  start= 37.7→end= 41.3 (bucket 37-38)  steps=  352  ε=0.020  avg100=215.1
+[Ep  967]  start= 38.4→end= 38.7 (bucket 38-39)  steps=   26  ε=0.020  avg100=211.9
+[Ep  968]  start= 29.6→end= 30.6 (bucket 29-30)  steps=  106  ε=0.020  avg100=212.4
+[Ep  969]  start= 29.2→end= 30.1 (bucket 29-30)  steps=   94  ε=0.020  avg100=212.5
+[Ep  970]  start= 30.2→end= 32.5 (bucket 30-31)  steps=  227  ε=0.020  avg100=209.7
+[Ep  971]  start= 22.2→end= 23.6 (bucket 22-23)  steps=  142  ε=0.020  avg100=209.9
+[Ep  972]  start= 26.7→end= 29.9 (bucket 26-27)  steps=  319  ε=0.020  avg100=207.2
+[Ep  973]  start= 17.9→end= 18.8 (bucket 17-18)  steps=   94  ε=0.020  avg100=205.0
+[Ep  974]  start= 27.8→end= 33.0 (bucket 27-28)  steps=  519  ε=0.020  avg100=206.9
+[Ep  975]  start= 19.6→end= 20.7 (bucket 19-20)  steps=  110  ε=0.020  avg100=204.6
+[Ep  976]  start= 43.5→end= 45.7 (bucket 43-44)  steps=  219  ε=0.020  avg100=203.9
+[Ep  977]  start= 17.6→end= 20.1 (bucket 17-18)  steps=  250  ε=0.020  avg100=205.7
+[Ep  978]  start= 42.7→end= 45.9 (bucket 42-43)  steps=  320  ε=0.020  avg100=195.8
+[Ep  979]  start= 25.5→end= 26.1 (bucket 25-26)  steps=   66  ε=0.020  avg100=195.9
+[Ep  980]  start= 31.3→end= 39.4 (bucket 31-32)  steps=  801  ε=0.020  avg100=200.4
+[Ep  981]  start= 25.5→end= 26.1 (bucket 25-26)  steps=   66  ε=0.020  avg100=200.2
+[Ep  982]  start= 23.8→end= 26.5 (bucket 23-24)  steps=  275  ε=0.020  avg100=199.7
+[Ep  983]  start= 38.3→end= 41.3 (bucket 38-39)  steps=  297  ε=0.020  avg100=202.1
+[Ep  984]  start= 31.2→end= 36.4 (bucket 31-32)  steps=  520  ε=0.020  avg100=205.6
+[Ep  985]  start= 39.7→end= 40.7 (bucket 39-40)  steps=   97  ε=0.020  avg100=202.8
+[Ep  986]  start= 21.8→end= 23.9 (bucket 21-22)  steps=  212  ε=0.020  avg100=203.2
+[Ep  987]  start= 34.1→end= 35.6 (bucket 34-35)  steps=  155  ε=0.020  avg100=203.0
+[Ep  988]  start= 44.6→end= 45.8 (bucket 44-45)  steps=  118  ε=0.020  avg100=201.3
+[Ep  989]  start= 49.9→end= 50.0 (bucket 49-50)  steps=   24  ε=0.020  avg100=201.0
+[Ep  990]  start= 38.0→end= 39.0 (bucket 37-38)  steps=   99  ε=0.020  avg100=201.5
+[Ep  991]  start= 20.3→end= 21.1 (bucket 20-21)  steps=   76  ε=0.020  avg100=199.4
+[Ep  992]  start= 27.6→end= 30.2 (bucket 27-28)  steps=  263  ε=0.020  avg100=201.7
+[Ep  993]  start= 20.8→end= 23.0 (bucket 20-21)  steps=  220  ε=0.020  avg100=198.2
+[Ep  994]  start= 29.2→end= 30.0 (bucket 29-30)  steps=   76  ε=0.020  avg100=198.5
+[Ep  995]  start= 40.0→end= 43.1 (bucket 40-41)  steps=  307  ε=0.020  avg100=200.0
+[Ep  996]  start= 16.3→end= 18.9 (bucket 16-17)  steps=  256  ε=0.020  avg100=193.6
+[Ep  997]  start= 37.5→end= 38.9 (bucket 37-38)  steps=  137  ε=0.020  avg100=192.6
+[Ep  998]  start= 15.9→end= 22.1 (bucket 15-16)  steps=  624  ε=0.020  avg100=197.3
+[Ep  999]  start= 28.3→end= 30.2 (bucket 28-29)  steps=  189  ε=0.020  avg100=198.9
+[Ep 1000]  start= 19.5→end= 20.1 (bucket 19-20)  steps=   61  ε=0.020  avg100=198.9
+[Agent] Saved to checkpoints/exp_gamma95/dino_vision_ep1000.pth
+
+── Curriculum scores ──
+  [15-16]: avg=266.4
+  [16-17]: avg=182.8
+  [17-18]: avg=189.7
+  [18-19]: avg=216.5
+  [19-20]: avg=128.5
+  [20-21]: avg=207.4
+  [21-22]: avg=201.2
+  [22-23]: avg=272.9
+  [23-24]: avg=287.4
+  [24-25]: avg=246.8
+  [25-26]: avg=168.7
+  [26-27]: avg=293.8
+  [27-28]: avg=303.3
+  [28-29]: avg=296.6
+  [29-30]: avg=139.6
+  [30-31]: avg=427.1
+  [31-32]: avg=365.5
+  [32-33]: avg=330.7
+  [33-34]: avg=173.4
+  [34-35]: avg=316.6
+  [35-36]: avg=411.3
+  [36-37]: avg=205.6
+  [37-38]: avg=175.2
+  [38-39]: avg=165.3
+  [39-40]: avg=286.2
+  [40-41]: avg=212.0
+  [41-42]: avg=560.5
+  [42-43]: avg=320.5
+  [43-44]: avg=201.3
+  [44-45]: avg=375.8
+  [45-46]: avg=621.5
+  [46-47]: avg=552.8
+  [47-48]: avg=748.2
+  [48-49]: avg=532.7
+  [49-50]: avg=320.8
+[Eval ep 1000] median=319 mean=462 min=75 max=1348  (best median 489)
+[Ep 1001]  start= 31.2→end= 33.5 (bucket 31-32)  steps=  233  ε=0.020  avg100=198.8
+[Ep 1002]  start= 35.8→end= 38.3 (bucket 35-36)  steps=  248  ε=0.020  avg100=199.1
+[Ep 1003]  start= 28.6→end= 29.3 (bucket 28-29)  steps=   70  ε=0.020  avg100=197.0
+[Ep 1004]  start= 42.4→end= 42.7 (bucket 42-43)  steps=   26  ε=0.020  avg100=194.0
+[Ep 1005]  start= 21.6→end= 24.5 (bucket 21-22)  steps=  291  ε=0.020  avg100=196.2
+[Ep 1006]  start= 38.6→end= 38.9 (bucket 38-39)  steps=   31  ε=0.020  avg100=193.0
+[Ep 1007]  start= 20.4→end= 23.5 (bucket 20-21)  steps=  309  ε=0.020  avg100=195.7
+[Ep 1008]  start= 20.0→end= 22.6 (bucket 19-20)  steps=  258  ε=0.020  avg100=195.0
+[Ep 1009]  start= 38.5→end= 40.7 (bucket 38-39)  steps=  220  ε=0.020  avg100=196.6
+[Ep 1010]  start= 38.9→end= 41.7 (bucket 38-39)  steps=  280  ε=0.020  avg100=197.6
+[Ep 1011]  start= 45.5→end= 47.6 (bucket 45-46)  steps=  203  ε=0.020  avg100=196.1
+[Ep 1012]  start= 16.9→end= 24.5 (bucket 16-17)  steps=  757  ε=0.020  avg100=201.9
+[Ep 1013]  start= 19.3→end= 21.0 (bucket 19-20)  steps=  176  ε=0.020  avg100=201.7
+[Ep 1014]  start= 39.7→end= 40.0 (bucket 39-40)  steps=   28  ε=0.020  avg100=201.3
+[Ep 1015]  start= 35.5→end= 37.0 (bucket 35-36)  steps=  152  ε=0.020  avg100=198.8
+[Ep 1016]  start= 37.5→end= 38.2 (bucket 37-38)  steps=   69  ε=0.020  avg100=198.2
+[Ep 1017]  start= 33.3→end= 35.7 (bucket 33-34)  steps=  247  ε=0.020  avg100=198.0
+[Ep 1018]  start= 21.8→end= 22.3 (bucket 21-22)  steps=   52  ε=0.020  avg100=197.2
+[Ep 1019]  start= 22.4→end= 26.3 (bucket 22-23)  steps=  390  ε=0.020  avg100=197.9
+[Ep 1020]  start= 44.0→end= 50.0 (bucket 43-44)  steps=  806  ε=0.020  avg100=205.2
+[Ep 1021]  start= 25.2→end= 28.8 (bucket 25-26)  steps=  358  ε=0.020  avg100=202.5
+[Ep 1022]  start= 43.7→end= 45.4 (bucket 43-44)  steps=  170  ε=0.020  avg100=201.2
+[Ep 1023]  start= 36.6→end= 37.0 (bucket 36-37)  steps=   32  ε=0.020  avg100=197.4
+[Ep 1024]  start= 42.1→end= 42.9 (bucket 42-43)  steps=   77  ε=0.020  avg100=197.1
+[Ep 1025]  start= 28.8→end= 30.3 (bucket 28-29)  steps=  147  ε=0.020  avg100=197.4
+[Ep 1026]  start= 42.5→end= 42.8 (bucket 42-43)  steps=   27  ε=0.020  avg100=196.2
+[Ep 1027]  start= 42.9→end= 45.1 (bucket 42-43)  steps=  221  ε=0.020  avg100=192.4
+[Ep 1028]  start= 34.6→end= 35.9 (bucket 34-35)  steps=  132  ε=0.020  avg100=192.6
+[Ep 1029]  start= 29.1→end= 34.9 (bucket 29-30)  steps=  583  ε=0.020  avg100=197.2
+[Ep 1030]  start= 38.1→end= 38.3 (bucket 38-39)  steps=   26  ε=0.020  avg100=196.9
+[Ep 1031]  start= 43.1→end= 44.1 (bucket 43-44)  steps=   98  ε=0.020  avg100=197.3
+[Ep 1032]  start= 18.0→end= 21.3 (bucket 17-18)  steps=  331  ε=0.020  avg100=200.0
+[Ep 1033]  start= 21.4→end= 23.6 (bucket 21-22)  steps=  215  ε=0.020  avg100=201.8
+[Ep 1034]  start= 29.9→end= 33.7 (bucket 29-30)  steps=  377  ε=0.020  avg100=205.2
+[Ep 1035]  start= 33.0→end= 34.9 (bucket 32-33)  steps=  186  ε=0.020  avg100=205.5
+[Ep 1036]  start= 19.8→end= 21.6 (bucket 19-20)  steps=  187  ε=0.020  avg100=206.6
+[Ep 1037]  start= 38.0→end= 38.4 (bucket 37-38)  steps=   36  ε=0.020  avg100=201.9
+[Ep 1038]  start= 40.9→end= 44.1 (bucket 40-41)  steps=  317  ε=0.020  avg100=204.8
+[Ep 1039]  start= 21.7→end= 24.9 (bucket 21-22)  steps=  315  ε=0.020  avg100=207.3
+[Ep 1040]  start= 38.4→end= 39.4 (bucket 38-39)  steps=  100  ε=0.020  avg100=206.9
+[Ep 1041]  start= 18.4→end= 19.4 (bucket 18-19)  steps=   99  ε=0.020  avg100=206.1
+[Ep 1042]  start= 49.1→end= 50.0 (bucket 49-50)  steps=  104  ε=0.020  avg100=204.3
+[Ep 1043]  start= 25.2→end= 33.5 (bucket 25-26)  steps=  833  ε=0.020  avg100=206.0
+[Ep 1044]  start= 32.2→end= 34.1 (bucket 32-33)  steps=  198  ε=0.020  avg100=207.0
+[Ep 1045]  start= 22.8→end= 25.3 (bucket 22-23)  steps=  257  ε=0.020  avg100=208.6
+[Ep 1046]  start= 36.7→end= 38.7 (bucket 36-37)  steps=  201  ε=0.020  avg100=209.3
+[Ep 1047]  start= 42.1→end= 43.2 (bucket 42-43)  steps=  110  ε=0.020  avg100=208.7
+[Ep 1048]  start= 39.0→end= 40.8 (bucket 39-40)  steps=  179  ε=0.020  avg100=209.1
+[Ep 1049]  start= 35.9→end= 38.4 (bucket 35-36)  steps=  254  ε=0.020  avg100=208.0
+[Ep 1050]  start= 15.6→end= 16.3 (bucket 15-16)  steps=   71  ε=0.020  avg100=204.8
+[Ep 1051]  start= 39.0→end= 39.4 (bucket 38-39)  steps=   44  ε=0.020  avg100=204.0
+[Ep 1052]  start= 18.9→end= 23.4 (bucket 18-19)  steps=  457  ε=0.020  avg100=208.1
+[Ep 1053]  start= 23.4→end= 28.9 (bucket 23-24)  steps=  545  ε=0.020  avg100=211.9
+[Ep 1054]  start= 37.8→end= 38.1 (bucket 37-38)  steps=   26  ε=0.020  avg100=211.6
+[Ep 1055]  start= 45.1→end= 45.8 (bucket 45-46)  steps=   76  ε=0.020  avg100=211.6
+[Ep 1056]  start= 33.8→end= 38.4 (bucket 33-34)  steps=  457  ε=0.020  avg100=214.6
+[Ep 1057]  start= 42.4→end= 46.2 (bucket 42-43)  steps=  382  ε=0.020  avg100=217.4
+[Ep 1058]  start= 23.3→end= 26.5 (bucket 23-24)  steps=  319  ε=0.020  avg100=220.0
+[Ep 1059]  start= 38.5→end= 41.2 (bucket 38-39)  steps=  275  ε=0.020  avg100=221.6
+[Ep 1060]  start= 21.0→end= 21.6 (bucket 20-21)  steps=   67  ε=0.020  avg100=220.3
+[Ep 1061]  start= 21.9→end= 22.7 (bucket 21-22)  steps=   78  ε=0.020  avg100=220.7
+[Ep 1062]  start= 28.7→end= 29.3 (bucket 28-29)  steps=   53  ε=0.020  avg100=220.1
+[Ep 1063]  start= 36.0→end= 41.2 (bucket 36-37)  steps=  514  ε=0.020  avg100=224.5
+[Ep 1064]  start= 16.6→end= 18.2 (bucket 16-17)  steps=  160  ε=0.020  avg100=223.9
+[Ep 1065]  start= 40.9→end= 41.1 (bucket 40-41)  steps=   24  ε=0.020  avg100=222.8
+[Ep 1066]  start= 21.5→end= 24.4 (bucket 21-22)  steps=  292  ε=0.020  avg100=222.2
+[Ep 1067]  start= 26.1→end= 31.6 (bucket 26-27)  steps=  550  ε=0.020  avg100=227.4
+[Ep 1068]  start= 48.6→end= 50.0 (bucket 48-49)  steps=  169  ε=0.020  avg100=228.1
+[Ep 1069]  start= 38.7→end= 39.4 (bucket 38-39)  steps=   79  ε=0.020  avg100=227.9
+[Ep 1070]  start= 43.4→end= 44.1 (bucket 43-44)  steps=   69  ε=0.020  avg100=226.3
+[Ep 1071]  start= 16.2→end= 17.1 (bucket 16-17)  steps=   91  ε=0.020  avg100=225.8
+[Ep 1072]  start= 38.2→end= 39.6 (bucket 38-39)  steps=  135  ε=0.020  avg100=224.0
+[Ep 1073]  start= 21.0→end= 22.0 (bucket 21-22)  steps=  101  ε=0.020  avg100=224.1
+[Ep 1074]  start= 28.5→end= 30.5 (bucket 28-29)  steps=  198  ε=0.020  avg100=220.9
+[Ep 1075]  start= 16.3→end= 18.1 (bucket 16-17)  steps=  184  ε=0.020  avg100=221.6
+[Ep 1076]  start= 37.5→end= 39.5 (bucket 37-38)  steps=  198  ε=0.020  avg100=221.4
+[Ep 1077]  start= 17.1→end= 18.8 (bucket 17-18)  steps=  179  ε=0.020  avg100=220.7
+[Ep 1078]  start= 38.4→end= 40.7 (bucket 38-39)  steps=  230  ε=0.020  avg100=219.8
+[Ep 1079]  start= 34.9→end= 43.1 (bucket 34-35)  steps=  813  ε=0.020  avg100=227.2
+[Ep 1080]  start= 36.1→end= 37.2 (bucket 36-37)  steps=  116  ε=0.020  avg100=220.4
+[Ep 1081]  start= 33.5→end= 35.0 (bucket 33-34)  steps=  143  ε=0.020  avg100=221.2
+[Ep 1082]  start= 40.5→end= 41.1 (bucket 40-41)  steps=   65  ε=0.020  avg100=219.1
+[Ep 1083]  start= 26.3→end= 26.8 (bucket 26-27)  steps=   49  ε=0.020  avg100=216.6
+[Ep 1084]  start= 49.2→end= 50.0 (bucket 49-50)  steps=  233  ε=0.020  avg100=213.7
+[Ep 1085]  start= 18.4→end= 22.6 (bucket 18-19)  steps=  420  ε=0.020  avg100=216.9
+[Ep 1086]  start= 31.2→end= 34.3 (bucket 31-32)  steps=  314  ε=0.020  avg100=218.0
+[Ep 1087]  start= 20.2→end= 25.9 (bucket 20-21)  steps=  569  ε=0.020  avg100=222.1
+[Ep 1088]  start= 17.4→end= 19.2 (bucket 17-18)  steps=  180  ε=0.020  avg100=222.7
+[Ep 1089]  start= 20.8→end= 23.3 (bucket 20-21)  steps=  258  ε=0.020  avg100=225.1
+[Ep 1090]  start= 30.2→end= 31.1 (bucket 30-31)  steps=   88  ε=0.020  avg100=225.0
+[Ep 1091]  start= 49.4→end= 50.0 (bucket 49-50)  steps=  764  ε=0.020  avg100=231.8
+[Ep 1092]  start= 40.6→end= 40.9 (bucket 40-41)  steps=   33  ε=0.020  avg100=229.5
+[Ep 1093]  start= 22.5→end= 32.6 (bucket 22-23)  steps= 1008  ε=0.020  avg100=237.4
+[Ep 1094]  start= 21.8→end= 24.6 (bucket 21-22)  steps=  283  ε=0.020  avg100=239.5
+[Ep 1095]  start= 30.2→end= 32.7 (bucket 30-31)  steps=  250  ε=0.020  avg100=238.9
+[Ep 1096]  start= 43.7→end= 44.9 (bucket 43-44)  steps=  116  ε=0.020  avg100=237.5
+[Ep 1097]  start= 33.9→end= 36.8 (bucket 33-34)  steps=  296  ε=0.020  avg100=239.1
+[Ep 1098]  start= 27.0→end= 29.6 (bucket 27-28)  steps=  255  ε=0.020  avg100=235.4
+[Ep 1099]  start= 22.9→end= 25.3 (bucket 22-23)  steps=  239  ε=0.020  avg100=235.9
+[Ep 1100]  start= 33.4→end= 34.8 (bucket 33-34)  steps=  136  ε=0.020  avg100=236.7
+[Eval ep 1100] median=292 mean=259 min=70 max=503  (best median 489)
+[Ep 1101]  start= 28.9→end= 29.3 (bucket 28-29)  steps=   40  ε=0.020  avg100=234.7
+[Ep 1102]  start= 40.7→end= 41.5 (bucket 40-41)  steps=   84  ε=0.020  avg100=233.1
+[Ep 1103]  start= 23.6→end= 25.7 (bucket 23-24)  steps=  210  ε=0.020  avg100=234.5
+[Ep 1104]  start= 37.3→end= 37.6 (bucket 37-38)  steps=   30  ε=0.020  avg100=234.5
+[Ep 1105]  start= 34.8→end= 38.2 (bucket 34-35)  steps=  333  ε=0.020  avg100=235.0
+[Ep 1106]  start= 40.9→end= 41.7 (bucket 40-41)  steps=   83  ε=0.020  avg100=235.5
+[Ep 1107]  start= 32.0→end= 33.9 (bucket 32-33)  steps=  190  ε=0.020  avg100=234.3
+[Ep 1108]  start= 27.9→end= 40.7 (bucket 27-28)  steps= 1282  ε=0.020  avg100=244.5
+[Ep 1109]  start= 26.9→end= 32.0 (bucket 26-27)  steps=  505  ε=0.020  avg100=247.4
+[Ep 1110]  start= 20.9→end= 23.0 (bucket 20-21)  steps=  209  ε=0.020  avg100=246.7
+[Ep 1111]  start= 38.3→end= 39.1 (bucket 38-39)  steps=   80  ε=0.020  avg100=245.4
+[Ep 1112]  start= 22.4→end= 27.0 (bucket 22-23)  steps=  461  ε=0.020  avg100=242.5
+[Ep 1113]  start= 43.4→end= 46.0 (bucket 43-44)  steps=  261  ε=0.020  avg100=243.3
+[Ep 1114]  start= 30.4→end= 31.2 (bucket 30-31)  steps=   76  ε=0.020  avg100=243.8
+[Ep 1115]  start= 16.6→end= 17.2 (bucket 16-17)  steps=   65  ε=0.020  avg100=242.9
+[Ep 1116]  start= 45.1→end= 47.4 (bucket 45-46)  steps=  228  ε=0.020  avg100=244.5
+[Ep 1117]  start= 42.9→end= 50.0 (bucket 42-43)  steps=  710  ε=0.020  avg100=249.2
+[Ep 1118]  start= 33.8→end= 34.9 (bucket 33-34)  steps=  101  ε=0.020  avg100=249.7
+[Ep 1119]  start= 16.3→end= 17.0 (bucket 16-17)  steps=   76  ε=0.020  avg100=246.5
+[Ep 1120]  start= 37.4→end= 38.1 (bucket 37-38)  steps=   68  ε=0.020  avg100=239.1
+[Ep 1121]  start= 37.1→end= 46.0 (bucket 37-38)  steps=  891  ε=0.020  avg100=244.5
+[Ep 1122]  start= 36.7→end= 37.2 (bucket 36-37)  steps=   52  ε=0.020  avg100=243.3
+[Ep 1123]  start= 39.3→end= 40.4 (bucket 39-40)  steps=  103  ε=0.020  avg100=244.0
+[Ep 1124]  start= 48.5→end= 49.5 (bucket 48-49)  steps=  104  ε=0.020  avg100=244.3
+[Ep 1125]  start= 25.2→end= 32.0 (bucket 25-26)  steps=  681  ε=0.020  avg100=249.6
+[Ep 1126]  start= 20.8→end= 22.4 (bucket 20-21)  steps=  166  ε=0.020  avg100=251.0
+[Ep 1127]  start= 39.6→end= 39.9 (bucket 39-40)  steps=   27  ε=0.020  avg100=249.1
+[Ep 1128]  start= 19.4→end= 20.1 (bucket 19-20)  steps=   69  ε=0.020  avg100=248.4
+[Ep 1129]  start= 29.3→end= 30.0 (bucket 29-30)  steps=   66  ε=0.020  avg100=243.2
+[Ep 1130]  start= 31.9→end= 34.2 (bucket 31-32)  steps=  231  ε=0.020  avg100=245.3
+[Ep 1131]  start= 38.5→end= 41.5 (bucket 38-39)  steps=  298  ε=0.020  avg100=247.3
+[Ep 1132]  start= 40.5→end= 42.3 (bucket 40-41)  steps=  176  ε=0.020  avg100=245.8
+[Ep 1133]  start= 24.5→end= 30.2 (bucket 24-25)  steps=  566  ε=0.020  avg100=249.3
+[Ep 1134]  start= 17.7→end= 29.4 (bucket 17-18)  steps= 1169  ε=0.020  avg100=257.2
+[Ep 1135]  start= 39.2→end= 39.5 (bucket 39-40)  steps=   36  ε=0.020  avg100=255.7
+[Ep 1136]  start= 19.5→end= 21.7 (bucket 19-20)  steps=  226  ε=0.020  avg100=256.1
+[Ep 1137]  start= 39.9→end= 41.5 (bucket 39-40)  steps=  158  ε=0.020  avg100=257.3
+[Ep 1138]  start= 36.6→end= 37.9 (bucket 36-37)  steps=  130  ε=0.020  avg100=255.4
+[Ep 1139]  start= 40.5→end= 41.1 (bucket 40-41)  steps=   64  ε=0.020  avg100=252.9
+[Ep 1140]  start= 39.9→end= 40.8 (bucket 39-40)  steps=   84  ε=0.020  avg100=252.8
+[Ep 1141]  start= 19.4→end= 21.4 (bucket 19-20)  steps=  196  ε=0.020  avg100=253.7
+[Ep 1142]  start= 25.3→end= 29.3 (bucket 25-26)  steps=  404  ε=0.020  avg100=256.7
+[Ep 1143]  start= 47.0→end= 47.8 (bucket 47-48)  steps=   77  ε=0.020  avg100=249.2
+[Ep 1144]  start= 18.5→end= 22.4 (bucket 18-19)  steps=  391  ε=0.020  avg100=251.1
+[Ep 1145]  start= 44.9→end= 45.3 (bucket 44-45)  steps=   38  ε=0.020  avg100=248.9
+[Ep 1146]  start= 40.3→end= 41.0 (bucket 40-41)  steps=   71  ε=0.020  avg100=247.6
+[Ep 1147]  start= 37.3→end= 40.5 (bucket 37-38)  steps=  319  ε=0.020  avg100=249.7
+[Ep 1148]  start= 39.1→end= 39.4 (bucket 39-40)  steps=   30  ε=0.020  avg100=248.2
+[Ep 1149]  start= 42.2→end= 47.9 (bucket 42-43)  steps=  570  ε=0.020  avg100=251.4
+[Ep 1150]  start= 40.1→end= 45.3 (bucket 40-41)  steps=  520  ε=0.020  avg100=255.8
+[Ep 1151]  start= 32.8→end= 33.4 (bucket 32-33)  steps=   61  ε=0.020  avg100=256.0
+[Ep 1152]  start= 42.3→end= 43.1 (bucket 42-43)  steps=   78  ε=0.020  avg100=252.2
+[Ep 1153]  start= 35.2→end= 37.4 (bucket 35-36)  steps=  221  ε=0.020  avg100=249.0
+[Ep 1154]  start= 35.3→end= 37.1 (bucket 35-36)  steps=  184  ε=0.020  avg100=250.6
+[Ep 1155]  start= 40.9→end= 41.7 (bucket 40-41)  steps=   86  ε=0.020  avg100=250.7
+[Ep 1156]  start= 40.4→end= 40.7 (bucket 40-41)  steps=   31  ε=0.020  avg100=246.4
+[Ep 1157]  start= 41.0→end= 45.5 (bucket 40-41)  steps=  454  ε=0.020  avg100=247.1
+[Ep 1158]  start= 20.9→end= 23.2 (bucket 20-21)  steps=  232  ε=0.020  avg100=246.3
+[Ep 1159]  start= 20.6→end= 22.7 (bucket 20-21)  steps=  207  ε=0.020  avg100=245.6
+[Ep 1160]  start= 36.8→end= 38.5 (bucket 36-37)  steps=  175  ε=0.020  avg100=246.7
+[Ep 1161]  start= 39.4→end= 40.3 (bucket 39-40)  steps=   92  ε=0.020  avg100=246.8
+[Ep 1162]  start= 15.6→end= 17.7 (bucket 15-16)  steps=  208  ε=0.020  avg100=248.3
+[Ep 1163]  start= 30.7→end= 33.5 (bucket 30-31)  steps=  278  ε=0.020  avg100=246.0
+[Ep 1164]  start= 43.7→end= 48.0 (bucket 43-44)  steps=  434  ε=0.020  avg100=248.7
+[Ep 1165]  start= 26.9→end= 28.8 (bucket 26-27)  steps=  189  ε=0.020  avg100=250.4
+[Ep 1166]  start= 21.4→end= 22.5 (bucket 21-22)  steps=  114  ε=0.020  avg100=248.6
+[Ep 1167]  start= 43.5→end= 44.2 (bucket 43-44)  steps=   68  ε=0.020  avg100=243.8
+[Ep 1168]  start= 43.3→end= 43.7 (bucket 43-44)  steps=   36  ε=0.020  avg100=242.4
+[Ep 1169]  start= 37.9→end= 38.2 (bucket 37-38)  steps=   29  ε=0.020  avg100=241.9
+[Ep 1170]  start= 48.1→end= 50.0 (bucket 48-49)  steps=  306  ε=0.020  avg100=244.3
+[Ep 1171]  start= 42.9→end= 44.9 (bucket 42-43)  steps=  203  ε=0.020  avg100=245.4
+[Ep 1172]  start= 45.6→end= 46.7 (bucket 45-46)  steps=  104  ε=0.020  avg100=245.1
+[Ep 1173]  start= 42.1→end= 43.8 (bucket 42-43)  steps=  170  ε=0.020  avg100=245.8
+[Ep 1174]  start= 25.1→end= 25.6 (bucket 25-26)  steps=   54  ε=0.020  avg100=244.4
+[Ep 1175]  start= 22.6→end= 25.4 (bucket 22-23)  steps=  280  ε=0.020  avg100=245.3
+[Ep 1176]  start= 16.7→end= 17.9 (bucket 16-17)  steps=  120  ε=0.020  avg100=244.6
+[Ep 1177]  start= 45.7→end= 50.0 (bucket 45-46)  steps= 1336  ε=0.020  avg100=256.1
+[Ep 1178]  start= 30.7→end= 39.0 (bucket 30-31)  steps=  831  ε=0.020  avg100=262.1
+[Ep 1179]  start= 39.9→end= 40.2 (bucket 39-40)  steps=   25  ε=0.020  avg100=254.3
+[Ep 1180]  start= 15.4→end= 16.1 (bucket 15-16)  steps=   74  ε=0.020  avg100=253.8
+[Ep 1181]  start= 21.2→end= 24.7 (bucket 21-22)  steps=  355  ε=0.020  avg100=256.0
+[Ep 1182]  start= 39.5→end= 40.6 (bucket 39-40)  steps=  117  ε=0.020  avg100=256.5
+[Ep 1183]  start= 31.3→end= 32.5 (bucket 31-32)  steps=  123  ε=0.020  avg100=257.2
+[Ep 1184]  start= 19.5→end= 24.6 (bucket 19-20)  steps=  514  ε=0.020  avg100=260.0
+[Ep 1185]  start= 17.5→end= 19.0 (bucket 17-18)  steps=  155  ε=0.020  avg100=257.4
+[Ep 1186]  start= 33.1→end= 35.4 (bucket 33-34)  steps=  223  ε=0.020  avg100=256.5
+[Ep 1187]  start= 43.7→end= 44.4 (bucket 43-44)  steps=   76  ε=0.020  avg100=251.5
+[Ep 1188]  start= 16.2→end= 16.8 (bucket 16-17)  steps=   66  ε=0.020  avg100=250.4
+[Ep 1189]  start= 39.2→end= 40.5 (bucket 39-40)  steps=  133  ε=0.020  avg100=249.2
+[Ep 1190]  start= 43.6→end= 45.6 (bucket 43-44)  steps=  205  ε=0.020  avg100=250.3
+[Ep 1191]  start= 15.5→end= 16.2 (bucket 15-16)  steps=   62  ε=0.020  avg100=243.3
+[Ep 1192]  start= 27.2→end= 28.2 (bucket 27-28)  steps=   99  ε=0.020  avg100=244.0
+[Ep 1193]  start= 28.3→end= 32.1 (bucket 28-29)  steps=  382  ε=0.020  avg100=237.7
+[Ep 1194]  start= 24.2→end= 25.9 (bucket 24-25)  steps=  163  ε=0.020  avg100=236.5
+[Ep 1195]  start= 36.5→end= 36.9 (bucket 36-37)  steps=   33  ε=0.020  avg100=234.3
+[Ep 1196]  start= 42.8→end= 43.4 (bucket 42-43)  steps=   64  ε=0.020  avg100=233.8
+[Ep 1197]  start= 26.0→end= 26.8 (bucket 25-26)  steps=   89  ε=0.020  avg100=231.7
+[Ep 1198]  start= 16.2→end= 16.9 (bucket 16-17)  steps=   67  ε=0.020  avg100=229.9
+[Ep 1199]  start= 17.4→end= 18.5 (bucket 17-18)  steps=  104  ε=0.020  avg100=228.5
+[Ep 1200]  start= 18.5→end= 19.4 (bucket 18-19)  steps=   84  ε=0.020  avg100=228.0
+[Agent] Saved to checkpoints/exp_gamma95/dino_vision_ep1200.pth
+
+── Curriculum scores ──
+  [15-16]: avg=167.2
+  [16-17]: avg=125.9
+  [17-18]: avg=299.8
+  [18-19]: avg=259.0
+  [19-20]: avg=237.5
+  [20-21]: avg=230.9
+  [21-22]: avg=221.5
+  [22-23]: avg=381.7
+  [23-24]: avg=310.0
+  [24-25]: avg=281.1
+  [25-26]: avg=283.8
+  [26-27]: avg=301.5
+  [27-28]: avg=412.8
+  [28-29]: avg=208.0
+  [29-30]: avg=219.6
+  [30-31]: avg=393.2
+  [31-32]: avg=275.3
+  [32-33]: avg=222.5
+  [33-34]: avg=199.5
+  [34-35]: avg=375.7
+  [35-36]: avg=275.3
+  [36-37]: avg=146.1
+  [37-38]: avg=222.0
+  [38-39]: avg=171.7
+  [39-40]: avg=103.4
+  [40-41]: avg=204.3
+  [41-42]: avg=560.5
+  [42-43]: avg=224.1
+  [43-44]: avg=168.8
+  [44-45]: avg=308.2
+  [45-46]: avg=541.1
+  [46-47]: avg=552.8
+  [47-48]: avg=613.9
+  [48-49]: avg=372.2
+  [49-50]: avg=367.6
+[Eval ep 1200] median=281 mean=431 min=70 max=1259  (best median 489)
+[Ep 1201]  start= 29.8→end= 34.8 (bucket 29-30)  steps=  502  ε=0.020  avg100=232.6
+[Ep 1202]  start= 24.3→end= 26.7 (bucket 24-25)  steps=  237  ε=0.020  avg100=234.1
+[Ep 1203]  start= 38.7→end= 39.3 (bucket 38-39)  steps=   60  ε=0.020  avg100=232.6
+[Ep 1204]  start= 37.9→end= 40.4 (bucket 37-38)  steps=  251  ε=0.020  avg100=234.8
+[Ep 1205]  start= 30.2→end= 31.6 (bucket 30-31)  steps=  134  ε=0.020  avg100=232.9
+[Ep 1206]  start= 43.1→end= 45.9 (bucket 43-44)  steps=  278  ε=0.020  avg100=234.8
+[Ep 1207]  start= 26.7→end= 27.3 (bucket 26-27)  steps=   61  ε=0.020  avg100=233.5
+[Ep 1208]  start= 32.8→end= 34.0 (bucket 32-33)  steps=  122  ε=0.020  avg100=221.9
+[Ep 1209]  start= 34.3→end= 36.4 (bucket 34-35)  steps=  215  ε=0.020  avg100=219.0
+[Ep 1210]  start= 28.8→end= 30.3 (bucket 28-29)  steps=  148  ε=0.020  avg100=218.4
+[Ep 1211]  start= 42.6→end= 43.7 (bucket 42-43)  steps=  113  ε=0.020  avg100=218.7
+[Ep 1212]  start= 17.9→end= 18.5 (bucket 17-18)  steps=   60  ε=0.020  avg100=214.7
+[Ep 1213]  start= 30.8→end= 36.4 (bucket 30-31)  steps=  567  ε=0.020  avg100=217.8
+[Ep 1214]  start= 36.5→end= 37.9 (bucket 36-37)  steps=  136  ε=0.020  avg100=218.4
+[Ep 1215]  start= 24.0→end= 24.5 (bucket 24-25)  steps=   50  ε=0.020  avg100=218.2
+[Ep 1216]  start= 35.0→end= 37.7 (bucket 35-36)  steps=  264  ε=0.020  avg100=218.6
+[Ep 1217]  start= 34.8→end= 35.2 (bucket 34-35)  steps=   39  ε=0.020  avg100=211.9
+[Ep 1218]  start= 19.0→end= 19.5 (bucket 18-19)  steps=   57  ε=0.020  avg100=211.4
+[Ep 1219]  start= 37.1→end= 37.5 (bucket 37-38)  steps=   38  ε=0.020  avg100=211.1
+[Ep 1220]  start= 25.3→end= 34.1 (bucket 25-26)  steps=  879  ε=0.020  avg100=219.2
+[Ep 1221]  start= 35.0→end= 38.9 (bucket 35-36)  steps=  381  ε=0.020  avg100=214.1
+[Ep 1222]  start= 21.1→end= 30.0 (bucket 21-22)  steps=  893  ε=0.020  avg100=222.5
+[Ep 1223]  start= 23.4→end= 24.1 (bucket 23-24)  steps=   70  ε=0.020  avg100=222.2

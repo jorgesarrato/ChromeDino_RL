@@ -1,0 +1,11 @@
+# Core requirements (always needed)
+pygame>=2.1
+numpy>=1.24
+torch>=2.0
+
+# Optional – for plotting training curves
+matplotlib>=3.7
+
+# Optional – for SB3Agent and DinoEnvSB3
+# stable-baselines3>=2.0
+# gymnasium>=0.29
